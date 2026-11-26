@@ -4,6 +4,12 @@
 # WAYLAND_DISPLAY exists and ends the session when that run returns.
 
 if [[ ${1-} == --inner ]]; then
+	# The Control Center and the tools it opens change the user's own settings,
+	# for the next login, while KWin keeps the clean ones it started with.
+	export XDG_CONFIG_HOME=$BIGCONTROLCENTER_USER_CONFIG
+	# KWin has written its monitor layout by now; a change from here on is the
+	# user's, made in the display settings.
+	cp -f -- "$BIGCONTROLCENTER_KWIN_CONFIG/kwinoutputconfig.json" "$BIGCONTROLCENTER_KWIN_CONFIG/kwinoutputconfig.json.start" 2>/dev/null
 	# D-Bus activated services, such as the KScreen backend behind the display
 	# settings, reach the compositor only through the activation environment.
 	dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY \
@@ -12,7 +18,15 @@ if [[ ${1-} == --inner ]]; then
 	exec bigcontrolcenter
 fi
 
-sed -i '/BorderlessMaximizedWindows=true/d' ~/.config/kwinrc
+# KWin starts from a configuration of its own, empty each time: a setting that
+# broke the desktop (zoom at its maximum, an unreadable scale, a window rule,
+# a mouse or cursor setting) must not follow the user into the repair session.
+# The system's defaults under /etc/xdg still apply, and the keyboard layout is
+# the system's (--locale1).
+export BIGCONTROLCENTER_USER_CONFIG=${XDG_CONFIG_HOME:-$HOME/.config}
+export BIGCONTROLCENTER_KWIN_CONFIG=${XDG_RUNTIME_DIR:?}/bigcontrolcenter-kwin
+rm -rf -- "$BIGCONTROLCENTER_KWIN_CONFIG"
+mkdir -m 700 -- "$BIGCONTROLCENTER_KWIN_CONFIG"
 # The Control Center offers the display reset only when this is set, and
 # creates the file to request it.
 export BIGCONTROLCENTER_RESET_DISPLAY="$XDG_RUNTIME_DIR/bigcontrolcenter-reset-display"
@@ -21,18 +35,22 @@ rm -f "$BIGCONTROLCENTER_RESET_DISPLAY"
 if [[ -e /etc/xdg/menus/plasma-applications.menu ]]; then
 	export XDG_MENU_PREFIX=plasma-
 fi
-kwin_wayland --xwayland --exit-with-session="$0 --inner"
+XDG_CONFIG_HOME=$BIGCONTROLCENTER_KWIN_CONFIG kwin_wayland --xwayland --locale1 --exit-with-session="$0 --inner"
 status=$?
 
-# KWin saves the monitor layout it holds when it exits, so the reset runs after it.
+repair_layout=$BIGCONTROLCENTER_KWIN_CONFIG/kwinoutputconfig.json
 if [[ -e $BIGCONTROLCENTER_RESET_DISPLAY ]]; then
 	rm -f "$BIGCONTROLCENTER_RESET_DISPLAY"
 	# Wayland: KWin's output configuration
-	rm -f "${XDG_CONFIG_HOME:-$HOME/.config}/kwinoutputconfig.json"
+	rm -f "$BIGCONTROLCENTER_USER_CONFIG/kwinoutputconfig.json"
 	# Xorg: KScreen's output configuration and the global scale it writes
 	rm -rf "${XDG_DATA_HOME:-$HOME/.local/share}/kscreen"
 	kwriteconfig6 --file kdeglobals --group KScreen --key ScaleFactor --delete
 	kwriteconfig6 --file kdeglobals --group KScreen --key ScreenScaleFactors --delete
 	kwriteconfig6 --file kcmfonts --group General --key forceFontDPI --delete
+elif [[ -f $repair_layout.start ]] && ! cmp -s -- "$repair_layout" "$repair_layout.start"; then
+	# Monitors set up in the display settings stay for the next login.
+	cp -f -- "$repair_layout" "$BIGCONTROLCENTER_USER_CONFIG/kwinoutputconfig.json"
 fi
+rm -rf -- "$BIGCONTROLCENTER_KWIN_CONFIG"
 exit "$status"
