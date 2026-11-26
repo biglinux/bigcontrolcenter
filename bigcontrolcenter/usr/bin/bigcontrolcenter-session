@@ -31,6 +31,16 @@ mkdir -m 700 -- "$BIGCONTROLCENTER_KWIN_CONFIG"
 # creates the file to request it.
 export BIGCONTROLCENTER_RESET_DISPLAY="$XDG_RUNTIME_DIR/bigcontrolcenter-reset-display"
 rm -f "$BIGCONTROLCENTER_RESET_DISPLAY"
+# On a boot where the login screen only came up drawn in software (written by
+# big-driver-manager-cli), the session is drawn the same way, so the driver
+# or the kernel can be changed from here.
+safe_video=/run/big-driver-manager/safe-video.env
+if [[ -r $safe_video ]]; then
+	set -a
+	# shellcheck source=/dev/null
+	. "$safe_video"
+	set +a
+fi
 # Arch ships only the prefixed menu; without the prefix KDE's service database is empty.
 if [[ -e /etc/xdg/menus/plasma-applications.menu ]]; then
 	export XDG_MENU_PREFIX=plasma-
