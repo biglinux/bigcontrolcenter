@@ -52,7 +52,7 @@ status=$?
 # the boot-time check does not see: once more, drawn in software, with the
 # settings big-driver-manager-cli writes to safe-video.env.
 if ((status != 0 && SECONDS - started < 10)) && [[ ${LIBGL_ALWAYS_SOFTWARE-} != 1 ]]; then
-	export LIBGL_ALWAYS_SOFTWARE=1 __GLX_VENDOR_LIBRARY_NAME=mesa GBM_BACKEND=dri GSK_RENDERER=gl \
+	export LIBGL_ALWAYS_SOFTWARE=1 __GLX_VENDOR_LIBRARY_NAME=mesa GBM_BACKEND=dri GBM_ALWAYS_SOFTWARE=1 GSK_RENDERER=gl \
 		__EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
 	XDG_CONFIG_HOME=$BIGCONTROLCENTER_KWIN_CONFIG kwin_wayland --xwayland --locale1 --exit-with-session="$0 --inner"
 	status=$?
