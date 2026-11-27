@@ -45,8 +45,18 @@ fi
 if [[ -e /etc/xdg/menus/plasma-applications.menu ]]; then
 	export XDG_MENU_PREFIX=plasma-
 fi
+started=$SECONDS
 XDG_CONFIG_HOME=$BIGCONTROLCENTER_KWIN_CONFIG kwin_wayland --xwayland --locale1 --exit-with-session="$0 --inner"
 status=$?
+# KWin failing within seconds is the video driver failing after login, which
+# the boot-time check does not see: once more, drawn in software, with the
+# settings big-driver-manager-cli writes to safe-video.env.
+if ((status != 0 && SECONDS - started < 10)) && [[ ${LIBGL_ALWAYS_SOFTWARE-} != 1 ]]; then
+	export LIBGL_ALWAYS_SOFTWARE=1 __GLX_VENDOR_LIBRARY_NAME=mesa \
+		__EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+	XDG_CONFIG_HOME=$BIGCONTROLCENTER_KWIN_CONFIG kwin_wayland --xwayland --locale1 --exit-with-session="$0 --inner"
+	status=$?
+fi
 
 repair_layout=$BIGCONTROLCENTER_KWIN_CONFIG/kwinoutputconfig.json
 if [[ -e $BIGCONTROLCENTER_RESET_DISPLAY ]]; then
