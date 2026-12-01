@@ -354,7 +354,6 @@ class AppFinder:
     def _find_static_desktop_files(self):
         """Return a list of static desktop files paths based on the shell script"""
         static_files = [
-            "/usr/share/applications/big-store.desktop",
             "/usr/share/applications/org.biglinux.welcome.desktop",
             "/usr/share/applications/bigcontrolcenter/pavucontrol-qt.desktop",
             "/usr/share/applications/bigcontrolcenter/me.timschneeberger.jdsp4linux.desktop",
@@ -631,10 +630,6 @@ class AppFinder:
             {
                 "app_id": "systemsettings",
                 "app_name": _("KDE Control Center"),
-                "app_categories": "System",
-            },
-            {
-                "app_id": "big-store",
                 "app_categories": "System",
             },
             {
