@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: BigControlCenter 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 01:34-0300\n"
+"POT-Creation-Date: 2026-11-30 22:35-0300\n"
 "PO-Revision-Date: 2026-10-03 06:33-0300\n"
 "Last-Translator: OpenAI\n"
 "Language-Team: hr\n"
@@ -17,7 +17,7 @@ msgstr ""
 
 #: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:84
 #: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:161
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:420
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:431
 msgid "Control Center"
 msgstr "Centar za upravljanje"
 
@@ -43,23 +43,31 @@ msgstr "Programi"
 msgid "Search..."
 msgstr "Pretraži..."
 
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:216
+msgid "No Results Found"
+msgstr "Nema pronađenih rezultata"
+
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:217
+msgid "Try a different search"
+msgstr "Pokušaj drugačiju pretragu"
+
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 464
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:397
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:408
 #, python-brace-format
 msgid "Executing special command: {0}"
 msgstr "Izvršavanje posebne naredbe: {0}"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 468
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:401
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:412
 #, python-brace-format
 msgid "Launching: {0}"
 msgstr "Pokretanje: {0}"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 471
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:404
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:415
 #, python-brace-format
 msgid "Error launching program: {0}"
 msgstr "Greška prilikom pokretanja programa: {0}"
@@ -68,14 +76,14 @@ msgstr "Greška prilikom pokretanja programa: {0}"
 # line: 563
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 569
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:422
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:428
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:433
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:439
 msgid "BigLinux Team"
 msgstr "Tim BigLinux"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 568
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:427
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:438
 msgid "© 2025 BigLinux Team"
 msgstr "© 2025 Tim BigLinux"
 
@@ -123,11 +131,11 @@ msgstr "O sustavu"
 msgid "Other"
 msgstr "Ostalo"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:31
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:30
 msgid "Using Your Android Device's Internet on Linux via USB"
 msgstr "Korištenje interneta s vašeg Android uređaja na Linuxu putem USB-a"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:34
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:33
 msgid ""
 "Connect your Android smartphone to the Linux computer using a USB cable."
 msgstr ""
@@ -135,7 +143,7 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py,
 # line: 40
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:37
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:36
 msgid ""
 "On your smartphone, open 'Settings' and navigate to 'Network & Internet' or "
 "'Connections & Sharing'."
@@ -143,14 +151,14 @@ msgstr ""
 "Na pametnom telefonu otvorite „Postavke“ i idite na „Mreža i internet“ ili "
 "„Veze i dijeljenje“."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:40
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:39
 msgid "Look for 'USB Tethering', 'USB Tether', or similar terms and enable it."
 msgstr ""
 "Potražite „Dijeljenje internetske veze putem USB-a“, „USB tethering“ ili "
 "sličnu opciju i uključite je."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:44
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:63
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:43
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:62
 msgid ""
 "This will automatically establish the internet connection on your Linux "
 "computer without requiring any additional configuration."
@@ -158,7 +166,7 @@ msgstr ""
 "Ovo će automatski uspostaviti internetsku vezu na vašem računalu s Linuxom "
 "bez potrebe za dodatnom konfiguracijom."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:47
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:46
 msgid ""
 "If your Android device is not connected to Wi-Fi and is using cellular data, "
 "this tethering will consume data from your cellular plan. To avoid data "
@@ -170,20 +178,20 @@ msgstr ""
 "biste izbjegli troškove prijenosa podataka, prije uključivanja dijeljenja "
 "veze provjerite je li vaš Android uređaj povezan s Wi-Fi mrežom."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:54
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:53
 msgid "Using Your iOS Device's Internet on Linux via USB"
 msgstr "Korištenje interneta s vašeg iOS uređaja na Linuxu putem USB-a"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:56
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:55
 msgid "Connect your iOS device to the Linux computer using a USB cable."
 msgstr "Povežite svoj iOS uređaj s Linux računalom pomoću USB kabela."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:57
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:56
 msgid "On your iOS device, go to 'Settings', then select 'Personal Hotspot'."
 msgstr ""
 "Na iOS uređaju idite na „Postavke“, zatim odaberite „Osobna pristupna točka“."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:59
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:58
 msgid ""
 "Enable 'Allow Others to Join'. This may automatically enable 'USB Tethering' "
 "if a USB connection is detected."
@@ -191,7 +199,7 @@ msgstr ""
 "Uključite „Dopusti drugima da se pridruže“. Ako se otkrije USB veza, "
 "dijeljenje internetske veze putem USB-a može se automatski uključiti."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:66
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:65
 msgid ""
 "If your iOS device is not connected to Wi-Fi and is using cellular data, "
 "this tethering will consume data from your cellular plan. To avoid data "
@@ -205,7 +213,7 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py,
 # line: 102
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:99
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:94
 msgid ""
 "To share your smartphone's internet connection with a Linux computer using a "
 "USB cable, follow these steps:"
@@ -213,7 +221,7 @@ msgstr ""
 "Da biste dijelili internetsku vezu svog pametnog telefona s Linux računalom "
 "putem USB kabela, slijedite ove korake:"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:154
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:149
 msgid "Close"
 msgstr "Zatvori"
 

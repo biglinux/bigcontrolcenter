@@ -211,7 +211,15 @@ class BigControlCenterApp(Adw.Application):
 
         # Create the program grid
         self.program_grid = ProgramGrid(self)
-        content_toolbar_view.set_content(self.program_grid)
+        no_results_page = Adw.StatusPage(
+            icon_name="system-search-symbolic",
+            title=_("No Results Found"),
+            description=_("Try a different search"),
+        )
+        self.content_stack = Gtk.Stack()
+        self.content_stack.add_named(self.program_grid, "programs")
+        self.content_stack.add_named(no_results_page, "no-results")
+        content_toolbar_view.set_content(self.content_stack)
 
         # Create content page
         self.content_page = Adw.NavigationPage.new(content_toolbar_view, "Programs")
@@ -349,6 +357,9 @@ class BigControlCenterApp(Adw.Application):
             ]
         self.filtered_programs.sort(key=lambda x: x["app_name"])
         self.program_grid.update_grid(self.filtered_programs)
+        self.content_stack.set_visible_child_name(
+            "programs" if self.filtered_programs else "no-results"
+        )
         self.set_status_message("")
 
     def on_search_changed(self, search_entry):

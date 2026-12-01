@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: BigControlCenter 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 01:34-0300\n"
+"POT-Creation-Date: 2026-11-30 22:35-0300\n"
 "PO-Revision-Date: 2026-10-03 06:33-0300\n"
 "Last-Translator: OpenAI\n"
 "Language-Team: is\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:84
 #: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:161
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:420
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:431
 msgid "Control Center"
 msgstr "Stjórnstöð"
 
@@ -42,23 +42,31 @@ msgstr "Forrit"
 msgid "Search..."
 msgstr "Leita..."
 
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:216
+msgid "No Results Found"
+msgstr "Engar niðurstöður fundust"
+
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:217
+msgid "Try a different search"
+msgstr "Reyndu aðra leit"
+
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 464
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:397
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:408
 #, python-brace-format
 msgid "Executing special command: {0}"
 msgstr "Keyri sérstaka skipun: {0}"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 468
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:401
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:412
 #, python-brace-format
 msgid "Launching: {0}"
 msgstr "Ræsir: {0}"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 471
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:404
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:415
 #, python-brace-format
 msgid "Error launching program: {0}"
 msgstr "Villa við að ræsa forrit: {0}"
@@ -67,14 +75,14 @@ msgstr "Villa við að ræsa forrit: {0}"
 # line: 563
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 569
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:422
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:428
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:433
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:439
 msgid "BigLinux Team"
 msgstr "BigLinux-teymið"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 568
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:427
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:438
 msgid "© 2025 BigLinux Team"
 msgstr "© 2025 BigLinux-teymið"
 
@@ -122,18 +130,18 @@ msgstr "Um"
 msgid "Other"
 msgstr "Annað"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:31
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:30
 msgid "Using Your Android Device's Internet on Linux via USB"
 msgstr "Notaðu internet Android-tækisins þíns á Linux með USB"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:34
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:33
 msgid ""
 "Connect your Android smartphone to the Linux computer using a USB cable."
 msgstr "Tengdu Android-snjallsímann þinn við Linux-tölvuna með USB-snúru."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py,
 # line: 40
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:37
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:36
 msgid ""
 "On your smartphone, open 'Settings' and navigate to 'Network & Internet' or "
 "'Connections & Sharing'."
@@ -141,13 +149,13 @@ msgstr ""
 "Opnaðu „Stillingar“ á snjallsímanum og farðu í „Net og internet“ eða "
 "„Tengingar og deiling“."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:40
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:39
 msgid "Look for 'USB Tethering', 'USB Tether', or similar terms and enable it."
 msgstr ""
 "Leitaðu að „USB-tjóðrun“, „USB Tethering“ eða svipuðu heiti og virkjaðu það."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:44
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:63
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:43
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:62
 msgid ""
 "This will automatically establish the internet connection on your Linux "
 "computer without requiring any additional configuration."
@@ -155,7 +163,7 @@ msgstr ""
 "Þetta kemur sjálfkrafa á internettengingu á Linux-tölvunni þinni án þess að "
 "þörf sé á frekari stillingum."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:47
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:46
 msgid ""
 "If your Android device is not connected to Wi-Fi and is using cellular data, "
 "this tethering will consume data from your cellular plan. To avoid data "
@@ -167,21 +175,21 @@ msgstr ""
 "gagnagjöld skaltu ganga úr skugga um að Android-tækið þitt sé tengt við Wi-"
 "Fi-net áður en þú virkjar tjóðrun."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:54
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:53
 msgid "Using Your iOS Device's Internet on Linux via USB"
 msgstr "Notaðu internet iOS-tækisins þíns á Linux með USB"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:56
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:55
 msgid "Connect your iOS device to the Linux computer using a USB cable."
 msgstr "Tengdu iOS-tækið þitt við Linux-tölvuna með USB-snúru."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:57
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:56
 msgid "On your iOS device, go to 'Settings', then select 'Personal Hotspot'."
 msgstr ""
 "Í iOS-tækinu þínu skaltu fara í „Stillingar“ og velja síðan „Eigin "
 "netpunktur“."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:59
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:58
 msgid ""
 "Enable 'Allow Others to Join'. This may automatically enable 'USB Tethering' "
 "if a USB connection is detected."
@@ -189,7 +197,7 @@ msgstr ""
 "Virkjaðu „Leyfa öðrum að tengjast“. Þetta gæti sjálfkrafa virkjað USB-"
 "tjóðrun ef USB-tenging finnst."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:66
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:65
 msgid ""
 "If your iOS device is not connected to Wi-Fi and is using cellular data, "
 "this tethering will consume data from your cellular plan. To avoid data "
@@ -203,7 +211,7 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py,
 # line: 102
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:99
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:94
 msgid ""
 "To share your smartphone's internet connection with a Linux computer using a "
 "USB cable, follow these steps:"
@@ -211,7 +219,7 @@ msgstr ""
 "Til að deila nettengingu snjallsímans með Linux-tölvu í gegnum USB-snúru "
 "skaltu fylgja þessum skrefum:"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:154
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:149
 msgid "Close"
 msgstr "Loka"
 

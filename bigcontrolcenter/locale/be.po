@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: BigControlCenter 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 01:34-0300\n"
+"POT-Creation-Date: 2026-11-30 22:35-0300\n"
 "PO-Revision-Date: 2026-10-03 06:33-0300\n"
 "Last-Translator: OpenAI\n"
 "Language-Team: be\n"
@@ -17,7 +17,7 @@ msgstr ""
 
 #: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:84
 #: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:161
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:420
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:431
 msgid "Control Center"
 msgstr "Цэнтр кіравання"
 
@@ -37,27 +37,35 @@ msgstr "Праграмы"
 msgid "Search..."
 msgstr "Пошук..."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:397
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:216
+msgid "No Results Found"
+msgstr "Нічога не знойдзена"
+
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:217
+msgid "Try a different search"
+msgstr "Паспрабуйце змяніць пошукавы запыт"
+
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:408
 #, python-brace-format
 msgid "Executing special command: {0}"
 msgstr "Выкананне спецыяльнай каманды: {0}"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:401
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:412
 #, python-brace-format
 msgid "Launching: {0}"
 msgstr "Запуск: {0}"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:404
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:415
 #, python-brace-format
 msgid "Error launching program: {0}"
 msgstr "Памылка запуску праграмы: {0}"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:422
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:428
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:433
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:439
 msgid "BigLinux Team"
 msgstr "Каманда BigLinux"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:427
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:438
 msgid "© 2025 BigLinux Team"
 msgstr "© 2025 Каманда BigLinux"
 
@@ -105,17 +113,17 @@ msgstr "Пра сістэму"
 msgid "Other"
 msgstr "Іншае"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:31
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:30
 msgid "Using Your Android Device's Internet on Linux via USB"
 msgstr "Выкарыстанне інтэрнэту з прылады Android у Linux праз USB"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:34
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:33
 msgid ""
 "Connect your Android smartphone to the Linux computer using a USB cable."
 msgstr ""
 "Падключыце смартфон Android да камп'ютара з Linux з дапамогай кабелю USB."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:37
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:36
 msgid ""
 "On your smartphone, open 'Settings' and navigate to 'Network & Internet' or "
 "'Connections & Sharing'."
@@ -123,14 +131,14 @@ msgstr ""
 "На смартфоне адкрыйце «Налады» і перайдзіце ў раздзел «Сетка і інтэрнэт» або "
 "«Падключэнні і агульны доступ»."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:40
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:39
 msgid "Look for 'USB Tethering', 'USB Tether', or similar terms and enable it."
 msgstr ""
 "Знайдзіце параметр «USB-мадэм», «Раздача інтэрнэту праз USB» або падобны і "
 "ўключыце яго."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:44
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:63
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:43
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:62
 msgid ""
 "This will automatically establish the internet connection on your Linux "
 "computer without requiring any additional configuration."
@@ -138,7 +146,7 @@ msgstr ""
 "Інтэрнэт-злучэнне на камп'ютары з Linux будзе ўсталявана аўтаматычна без "
 "дадатковых налад."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:47
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:46
 msgid ""
 "If your Android device is not connected to Wi-Fi and is using cellular data, "
 "this tethering will consume data from your cellular plan. To avoid data "
@@ -150,20 +158,20 @@ msgstr ""
 "пазбегнуць платы за трафік, падключыце прыладу Android да сеткі Wi-Fi перад "
 "уключэннем раздачы інтэрнэту."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:54
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:53
 msgid "Using Your iOS Device's Internet on Linux via USB"
 msgstr "Выкарыстанне інтэрнэту з прылады iOS у Linux праз USB"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:56
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:55
 msgid "Connect your iOS device to the Linux computer using a USB cable."
 msgstr "Падключыце прыладу iOS да камп'ютара з Linux з дапамогай кабелю USB."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:57
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:56
 msgid "On your iOS device, go to 'Settings', then select 'Personal Hotspot'."
 msgstr ""
 "На прыладзе iOS адкрыйце «Налады», затым выберыце «Асабісты пункт доступу»."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:59
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:58
 msgid ""
 "Enable 'Allow Others to Join'. This may automatically enable 'USB Tethering' "
 "if a USB connection is detected."
@@ -171,7 +179,7 @@ msgstr ""
 "Уключыце «Дазволіць іншым падключацца». Калі выяўлена падключэнне USB, "
 "раздача інтэрнэту праз USB можа ўключыцца аўтаматычна."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:66
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:65
 msgid ""
 "If your iOS device is not connected to Wi-Fi and is using cellular data, "
 "this tethering will consume data from your cellular plan. To avoid data "
@@ -183,7 +191,7 @@ msgstr ""
 "пазбегнуць платы за трафік, падключыце прыладу iOS да сеткі Wi-Fi перад "
 "уключэннем раздачы інтэрнэту."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:99
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:94
 msgid ""
 "To share your smartphone's internet connection with a Linux computer using a "
 "USB cable, follow these steps:"
@@ -191,7 +199,7 @@ msgstr ""
 "Каб падзяліцца інтэрнэт-злучэннем смартфона з камп'ютарам з Linux праз "
 "кабель USB, выканайце наступныя дзеянні:"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:154
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:149
 msgid "Close"
 msgstr "Закрыць"
 
