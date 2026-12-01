@@ -904,6 +904,13 @@ class AppFinder:
                 "app_categories": "Personalization",
             },
             {
+                "app_id": "kcm_plasmalogin",
+                "app_description": _(
+                    "Configure the login screen appearance and behavior"
+                ),
+                "app_categories": "Personalization",
+            },
+            {
                 "app_id": "kcm_smserver",
                 "app_name": _("Desktop Session"),
                 "app_exec": "kcmshell6 kcm_smserver",
