@@ -18,8 +18,11 @@ from ui.application import BigControlCenterApp
 
 def main():
     """Main application entry point"""
-    # The application ID should match the .desktop file name for proper icon display
-    app = BigControlCenterApp("bigcontrolcenter", Gio.ApplicationFlags.DEFAULT_FLAGS)
+    # bigcontrolcenter.desktop names this id in StartupWMClass, so the window
+    # keeps its menu entry and icon.
+    app = BigControlCenterApp(
+        "br.com.biglinux.bigcontrolcenter", Gio.ApplicationFlags.DEFAULT_FLAGS
+    )
 
     return app.run(sys.argv)
 
