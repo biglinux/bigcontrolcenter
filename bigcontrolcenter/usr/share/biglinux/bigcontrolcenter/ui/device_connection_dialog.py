@@ -24,7 +24,6 @@ class DeviceConnectionDialog:
 
     def __init__(self, parent_window):
         self.parent_window = parent_window
-        self.dialog = None
 
     def show_android_dialog(self):
         """Show dialog with Android USB tethering instructions"""
@@ -70,13 +69,9 @@ class DeviceConnectionDialog:
 
     def _show_dialog(self, title, instructions, note, warning):
         """Create and show a dialog with the given content"""
-        # Create a new dialog window
-        self.dialog = Adw.Window()
-        self.dialog.set_title(title)
-        self.dialog.set_default_size(600, -1)  # Width 600, default height
-        self.dialog.set_transient_for(self.parent_window)
-        self.dialog.set_modal(True)
-        self.dialog.set_hide_on_close(True)
+        dialog = Adw.Dialog()
+        dialog.set_title(title)
+        dialog.set_content_width(600)
 
         # Create content area with a toolbar view for header
         toolbar_view = Adw.ToolbarView()
@@ -153,16 +148,17 @@ class DeviceConnectionDialog:
 
         close_button = Gtk.Button(label=_("Close"))
         close_button.add_css_class("suggested-action")
-        close_button.connect("clicked", self._on_close_clicked)
+        close_button.connect("clicked", _close_dialog)
         button_box.append(close_button)
 
         content_box.append(button_box)
 
         # Set dialog content and show
-        self.dialog.set_content(toolbar_view)
-        self.dialog.present()
+        dialog.set_child(toolbar_view)
+        dialog.present(self.parent_window)
 
-    def _on_close_clicked(self, button):
-        """Handle close button click"""
-        if self.dialog:
-            self.dialog.close()
+
+def _close_dialog(button):
+    # The dialog is reached through the button so the handler holds no
+    # reference that would keep the closed dialog alive.
+    button.get_ancestor(Adw.Dialog).close()
