@@ -374,6 +374,9 @@ class AppFinder:
             "/usr/share/applications/br.com.biglinux.bighardwareinfo.desktop",
             "/usr/share/applications/big-kernel-manager.desktop",
             "/usr/share/applications/br.com.biglinux.networkinfo.desktop",
+            "/usr/share/applications/br.com.biglinux.BtrfsSnapshot.desktop",
+            "/usr/share/applications/br.com.biglinux.FreeSpace.desktop",
+            "/usr/share/applications/com.bigcommunity.BigSound.desktop",
             "/usr/share/applications/org.kde.kwalletmanager.desktop",
             "/usr/share/applications/org.ffado.FfadoMixer.desktop",
             "/usr/share/applications/stoken-gui.desktop",
@@ -1050,6 +1053,18 @@ class AppFinder:
                 "app_id": "br.com.biglinux.grub-restore",
                 "app_icon": "/usr/share/icons/bigicons-papient/scalable/apps/biglinux-grub-restore.svg",
                 "app_categories": "Star System",
+            },
+            {
+                "app_id": "br.com.biglinux.BtrfsSnapshot",
+                "app_categories": "Star System",
+            },
+            {
+                "app_id": "br.com.biglinux.FreeSpace",
+                "app_categories": "System",
+            },
+            {
+                "app_id": "com.bigcommunity.BigSound",
+                "app_categories": "Multimedia",
             },
             {
                 "app_id": "timeshift-gtk",
