@@ -86,7 +86,14 @@ class DeviceConnectionDialog:
         content_box.set_margin_end(24)
         content_box.set_margin_top(24)
         content_box.set_margin_bottom(24)
-        toolbar_view.set_content(content_box)
+        # The dialog is no taller than the main window, so a short window scrolls
+        # the guide instead of cutting off its header and Close button.
+        scrolled = Gtk.ScrolledWindow(
+            hscrollbar_policy=Gtk.PolicyType.NEVER,
+            propagate_natural_height=True,
+            child=content_box,
+        )
+        toolbar_view.set_content(scrolled)
 
         # Add intro text
         intro = Gtk.Label(
