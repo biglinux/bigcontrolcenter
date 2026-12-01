@@ -90,9 +90,6 @@ class AppFinder:
             "network-connect",
             "big-themes-gui",
         ]
-        # Set by bigcontrolcenter-session, started from the login manager
-        if os.environ.get("BIGCONTROLCENTER_RESET_DISPLAY"):
-            special_entries.append("reset-display")
         for entry_id in special_entries:
             # Skip if we already have this special entry processed from desktop files
             if entry_id in program_dict:
@@ -797,7 +794,7 @@ class AppFinder:
             },
             {
                 "app_id": "kcm_kscreen",
-                "app_exec": "kcmshell6 kcm_nightlight kgamma kcm_kscreen kwinscreenedges",
+                "app_exec": "kcmshell6 kcm_nightlight kcm_kscreen kwinscreenedges",
                 "app_description": _(
                     "Configure monitors, resolution, and screen arrangement"
                 ),
@@ -813,7 +810,7 @@ class AppFinder:
             },
             {
                 "app_id": "kcm_kwin_effects",
-                "app_exec": "kcmshell6 kwincompositing kcm_kwin_effects qtquicksettings",
+                "app_exec": "kcmshell6 kcm_kwin_effects qtquicksettings",
                 "app_description": _(
                     "Configure visual effects and animations for the desktop"
                 ),
@@ -821,7 +818,7 @@ class AppFinder:
             },
             {
                 "app_id": "kcm_kwinoptions",
-                "app_exec": "kcmshell6 kcm_kwintabbox kcm_kwinoptions kcm_kwinrules kcm_kwin_scripts kcm_kwintabbox",
+                "app_exec": "kcmshell6 kcm_kwintabbox kcm_kwinoptions kcm_kwinrules kcm_kwin_scripts",
                 "app_description": _("Configure how windows behave and interact"),
                 "app_categories": "Personalization",
             },
@@ -873,7 +870,7 @@ class AppFinder:
             },
             {
                 "app_id": "kcm_powerdevilprofilesconfig",
-                "app_exec": "kcmshell6 kcm_powerdevilprofilesconfig kcm_energyinfo kcm_mobile_power",
+                "app_exec": "kcmshell6 kcm_powerdevilprofilesconfig",
                 "app_description": _("Configure energy saving and battery settings"),
                 "app_categories": "Hardware",
             },
@@ -1036,16 +1033,6 @@ class AppFinder:
             {
                 "app_id": "kcm_cellular_network",
                 "app_categories": "Phone",
-            },
-            {
-                "app_id": "reset-display",
-                "app_name": _("Reset display settings"),
-                "app_exec": "#dialog-reset-display",
-                "app_description": _(
-                    "Restore the default resolution, position, refresh rate, scale and rotation of every monitor, on Wayland and Xorg"
-                ),
-                "app_icon": "video-display",
-                "app_categories": "Hardware",
             },
             {
                 "app_id": "network-connect",

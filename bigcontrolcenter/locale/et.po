@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: BigControlCenter 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-10 17:10-0300\n"
+"POT-Creation-Date: 2026-11-30 22:35-0300\n"
 "PO-Revision-Date: 2026-10-03 06:33-0300\n"
 "Last-Translator: OpenAI\n"
 "Language-Team: et\n"
@@ -14,139 +14,119 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:81
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:158
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:509
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:84
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:161
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:431
 msgid "Control Center"
 msgstr "Juhtimiskeskus"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 122
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:122
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:125
 msgid "About Control Center"
 msgstr "Juhtimiskeskuse kohta"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 272
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:166
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:169
 msgid "Categories"
 msgstr "Kategooriad"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 283
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:177
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:180
 msgid "Programs"
 msgstr "Programmid"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:182
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:185
 msgid "Search..."
 msgstr "Otsi..."
 
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:216
+msgid "No Results Found"
+msgstr "Tulemusi ei leitud"
+
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:217
+msgid "Try a different search"
+msgstr "Proovi mõnda muud otsingusõna"
+
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 464
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:432
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:408
 #, python-brace-format
 msgid "Executing special command: {0}"
 msgstr "Erikäsu täitmine: {0}"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 468
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:436
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:412
 #, python-brace-format
 msgid "Launching: {0}"
 msgstr "Käivitamine: {0}"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 471
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:439
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:415
 #, python-brace-format
 msgid "Error launching program: {0}"
 msgstr "Viga programmi käivitamisel: {0}"
-
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:455
-msgid "Reset display settings?"
-msgstr "Kas lähtestada ekraani seaded?"
-
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:457
-msgid ""
-"Resolution, position, refresh rate, scale and rotation of every monitor "
-"return to the defaults detected at the next login, on Wayland and Xorg. This "
-"session ends to apply them."
-msgstr ""
-"Kõigi monitoride eraldusvõime, asukoht, värskendussagedus, skaleerimine ja "
-"pööramine lähtestatakse Waylandis ja Xorgis järgmisel sisselogimisel "
-"tuvastatud vaikeväärtustele. Muudatuste rakendamiseks praegune seanss "
-"lõpetatakse."
-
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:460
-msgid "Cancel"
-msgstr "Loobu"
-
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:461
-msgid "Reset and Log Out"
-msgstr "Lähtesta ja logi välja"
-
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:476
-#, python-brace-format
-msgid "Could not reset display settings: {0}"
-msgstr "Ekraani seadete lähtestamine nurjus: {0}"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 563
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 569
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:511
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:517
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:433
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:439
 msgid "BigLinux Team"
 msgstr "BigLinuxi meeskond"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 568
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:516
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:438
 msgid "© 2025 BigLinux Team"
 msgstr "© 2025 BigLinuxi meeskond"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:81
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:82
 msgid "Main"
 msgstr "Avaleht"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:87
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:88
 msgid "Network and Internet"
 msgstr "Võrk ja internet"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:93
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:94
 msgid "Phone"
 msgstr "Telefon"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:99
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:100
 msgid "Customize"
 msgstr "Kohandamine"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:105
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:106
 msgid "Region and Language"
 msgstr "Piirkond ja keel"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:111
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:112
 msgid "Multimedia"
 msgstr "Multimeedia"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:117
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:118
 msgid "Accounts"
 msgstr "Kontod"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:123
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:124
 msgid "Devices"
 msgstr "Seadmed"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:129
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:130
 msgid "System"
 msgstr "Süsteem"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:135
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:136
 msgid "About"
 msgstr "Teave"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:141
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:142
 msgid "Other"
 msgstr "Muud"
 
@@ -230,7 +210,7 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py,
 # line: 102
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:98
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:94
 msgid ""
 "To share your smartphone's internet connection with a Linux computer using a "
 "USB cable, follow these steps:"
@@ -238,91 +218,91 @@ msgstr ""
 "Nutitelefoni internetiühenduse jagamiseks Linuxi arvutiga USB-kaabli kaudu "
 "järgi neid samme:"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:153
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:149
 msgid "Close"
 msgstr "Sulge"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 20
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:502
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:468
 msgid "Configure AppimageLauncher"
 msgstr "Seadista AppImageLauncher"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 21
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:505
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:471
 msgid "Choose the behavior of programs available in .appimage"
 msgstr "Vali .appimage-vormingus programmide käitumine"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 461
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:512
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:478
 msgid "Search for Zeroconf servers"
 msgstr "Otsi Zeroconf-servereid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 91
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:527
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:493
 msgid "Expand device support"
 msgstr "Laienda seadmete tuge"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 528
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:532
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:498
 msgid "Detailed information about your computer"
 msgstr "Üksikasjalik teave sinu arvuti kohta"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 536
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:537
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:503
 msgid "System foundation and video card support"
 msgstr "Süsteemi tuum ja videokaartide tugi"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 36
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:542
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:508
 msgid "Restore program configuration"
 msgstr "Taasta programmide seaded"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 82
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:547
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:513
 msgid "Search for SSH servers"
 msgstr "Otsi SSH-servereid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 87
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:553
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:519
 msgid "Search for VNC servers"
 msgstr "Otsi VNC-servereid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 568
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:559
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:525
 msgid "Cross-platform buildsystem"
 msgstr "Platvormideülene ehitussüsteem"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 513
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:564
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:534
 msgid "Advanced Firewall Settings"
 msgstr "Täpsemad tulemüüriseaded"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 115
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:577
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:547
 msgid "Advanced Audio Manager - Alsamixer"
 msgstr "Täpsem helihaldur – Alsamixer"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 520
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:583
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:553
 msgid "JamesDSP improving music and audio quality"
 msgstr "JamesDSP parandab muusika ja heli kvaliteeti"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 522
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:585
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:555
 msgid ""
 "Enhance your sound with equalizer, bass boost, surround, and other effects."
 msgstr ""
@@ -331,43 +311,43 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 590
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:591
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:561
 msgid "Partition or Format"
 msgstr "Loo partitsioonid või vorminda"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 600
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:596
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:566
 msgid "HP Printers"
 msgstr "HP printerid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 602
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:597
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:567
 msgid "Check status, ink level, and maintenance."
 msgstr "Kontrolli olekut ja tinditaset ning tee hooldustoiminguid."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 608
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:602
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:572
 msgid "HP Scanners"
 msgstr "HP skannerid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 610
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:603
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:573
 msgid "Configure and use HP scanning devices"
 msgstr "Seadista ja kasuta HP skannereid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 616
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:609
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:579
 msgid "Configure Kvantum Theme"
 msgstr "Seadista Kvantumi teema"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 619
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:611
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:581
 msgid ""
 "For Kvantum configuration to work, apply the Kvantum theme in 'Application "
 "Style'."
@@ -377,104 +357,104 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 626
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:617
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:587
 msgid "USB Device Formatter"
 msgstr "USB-seadmete vormindaja"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 628
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:619
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:589
 msgid "Format a USB device"
 msgstr "Vorminda USB-seade"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 634
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:625
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:595
 msgid "USB Image Writer"
 msgstr "Tõmmiste kirjutamine USB-seadmele"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 636
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:627
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:597
 msgid "Create a bootable USB device"
 msgstr "Loo käivitatav USB-seade"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 481
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:633
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:603
 msgid "Storage Usage"
 msgstr "Salvestusruumi kasutus"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 523
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:646
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:616
 msgid "Sound and microphone"
 msgstr "Heli ja mikrofon"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 524
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:648
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:618
 msgid "Configure or change audio input and output devices. (Ex: HDMI)"
 msgstr "Seadista või muuda heli sisend- ja väljundseadmeid. (Nt HDMI)"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 544
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:654
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:624
 msgid "Printers"
 msgstr "Printerid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 545
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:655
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:625
 msgid "Install, configure or remove printers."
 msgstr "Paigalda, seadista või eemalda printereid."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 551
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:660
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:630
 msgid "KDE Control Center"
 msgstr "KDE juhtimiskeskus"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 148
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:669
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:639
 msgid "Configure webcam or capture card"
 msgstr "Seadista veebikaamera või videohõivekaart"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 705
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:671
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:641
 msgid "Adjust settings and control webcams or video capture devices"
 msgstr "Muuda seadeid ja juhi veebikaameraid või videohõiveseadmeid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 715
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:679
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:649
 msgid "Configure accessibility options for users with special needs"
 msgstr "Seadista hõlbustusvõimalused erivajadustega kasutajatele"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 211
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:685
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:655
 msgid "Virtual desktops and activities"
 msgstr "Virtuaalsed töölauad ja tegevused"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 725
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:688
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:658
 msgid ""
 "Create more than one virtual work environment by switching between them."
 msgstr "Loo mitu virtuaalset töökeskkonda ja vaheta nende vahel."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 735
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:695
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:665
 msgid "Manage applications that start automatically on login"
 msgstr "Halda sisselogimisel automaatselt käivituvaid rakendusi"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 745
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:702
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:672
 msgid ""
 "Enabling search can consume significant memory and processing resources. "
 "This may cause the system to slow down, depending on the number of user "
@@ -485,140 +465,140 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 754
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:708
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:678
 msgid "Connect and manage Bluetooth devices"
 msgstr "Ühenda ja halda Bluetooth-seadmeid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 763
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:714
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:684
 msgid "Manage Thunderbolt devices and security settings"
 msgstr "Halda Thunderbolt-seadmeid ja turvaseadeid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 772
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:720
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:690
 msgid "Adjust date, time and timezone."
 msgstr "Määra kuupäev, kellaaeg ja ajavöönd."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 781
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:726
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:696
 msgid "Customize the color scheme of your desktop environment"
 msgstr "Kohanda oma töölauakeskkonna värviskeemi"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 791
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:733
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:703
 msgid "Select which applications to use for specific tasks"
 msgstr "Vali, milliseid rakendusi teatud ülesannete jaoks kasutada"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 800
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:739
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:709
 msgid "Change mouse cursor appearance and themes"
 msgstr "Muuda hiirekursori välimust ja teemasid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 809
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:745
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:715
 msgid "Configure default paths for documents, downloads and other folders"
 msgstr ""
 "Seadista dokumentide, allalaadimiste ja muude kaustade vaikimisi asukohad"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 819
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:752
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:722
 msgid "Change the visual appearance of the Plasma desktop"
 msgstr "Muuda Plasma töölaua välimust"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 829
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:759
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:729
 msgid "Configure which applications open specific file types"
 msgstr "Määra, millised rakendused avavad teatud tüüpi faile"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 848
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:765
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:735
 msgid "Manage permissions for Flatpak applications"
 msgstr "Halda Flatpaki rakenduste õigusi"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 857
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:781
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:751
 msgid "Install and configure system fonts and typography settings"
 msgstr "Paigalda ja seadista süsteemi fonte ja tüpograafiaseadeid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 866
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:787
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:757
 msgid "Configure game controllers and joysticks"
 msgstr "Seadista mängukontrollerid ja juhtkangid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 875
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:793
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:763
 msgid "Change the icon theme used throughout the system"
 msgstr "Muuda kogu süsteemis kasutatavat ikooniteemat"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 895
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:804
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:774
 msgid "Configure digital camera integration with your system"
 msgstr "Seadista digikaamera lõimimine süsteemiga"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 905
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:811
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:781
 msgid "Manage system services running in the background"
 msgstr "Halda taustal töötavaid süsteemiteenuseid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 914
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:818
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:788
 msgid "Layout settings, shortcuts and other options."
 msgstr "Klaviatuuripaigutuse seaded, kiirklahvid ja muud valikud."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 923
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:825
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:799
 msgid "Configure monitors, resolution, and screen arrangement"
 msgstr "Seadista monitorid, eraldusvõime ja ekraanide paigutus"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 930
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:831
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:805
 msgid "Window Decorations"
 msgstr "Akna dekoratsioonid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 933
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:833
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:807
 msgid "Change the appearance of window title bars and borders"
 msgstr "Muuda akende tiitliribade ja raamide välimust"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 943
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:841
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:815
 msgid "Configure visual effects and animations for the desktop"
 msgstr "Seadista töölaua visuaalefektid ja animatsioonid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 952
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:848
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:822
 msgid "Configure how windows behave and interact"
 msgstr "Seadista akende käitumine ja omavaheline suhtlus"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 961
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:855
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:829
 msgid "Configure mouse sensitivity, buttons and behavior"
 msgstr "Seadista hiire tundlikkus, nupud ja käitumine"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 971
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:862
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:836
 msgid ""
 "Advanced network configuration (VPN, WiFi, Wired, Static IP, PPPoE, ADSL, "
 "wired network, mobile broadband and others)."
@@ -628,157 +608,157 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 790
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:872
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:846
 msgid "QEFI Entry Manager"
 msgstr "Käivituskirjete haldur — QEFI"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 792
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:874
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:848
 msgid "Manage and configure boot entries for UEFI systems"
 msgstr "Halda ja seadista UEFI-süsteemide käivituskirjeid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 988
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:881
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:855
 msgid "Configure system and application notifications"
 msgstr "Seadista süsteemi ja rakenduste märguanded"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 994
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:886
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:864
 msgid "Boot Screen"
 msgstr "Algkäivitusekraan"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 997
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:888
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:866
 msgid "Change the splash screen shown during system startup"
 msgstr "Muuda süsteemi algkäivitusel kuvatavat ekraani"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1006
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:896
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:874
 msgid "Configure energy saving and battery settings"
 msgstr "Seadista energiasäästu ja aku valikud"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1015
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:902
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:880
 msgid "Configure network proxy settings for internet access"
 msgstr "Seadista internetiühenduse puhverserver"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1024
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:908
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:886
 msgid "Manage the history of recently accessed files"
 msgstr "Halda hiljuti avatud failide ajalugu"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1032
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:913
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:891
 msgid "Configure language, region, and format settings"
 msgstr "Seadista keel, piirkond ja vormingud"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1041
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:919
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:897
 msgid "Configure screen locking settings and appearance"
 msgstr "Seadista ekraani lukustamine ja selle välimus"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1051
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:926
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:904
 msgid "Configure the login screen appearance and behavior"
 msgstr "Seadista sisselogimisekraani välimus ja käitumine"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1058
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:932
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:910
 msgid "Desktop Session"
 msgstr "Töölauaseanss"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1060
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:934
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:912
 msgid "Configure session startup and shutdown behavior"
 msgstr "Seadista seansi käivitamise ja lõpetamise käitumine"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1068
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:940
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:918
 msgid "Configure sound effects for system events"
 msgstr "Seadista süsteemisündmuste heliefektid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1077
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:947
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:929
 msgid "Configure the splash screen shown while starting applications"
 msgstr "Seadista rakenduste käivitamisel kuvatav tiitelkuva"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1086
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:953
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:935
 msgid "Configure the visual appearance of applications"
 msgstr "Seadista rakenduste välimus"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1094
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:959
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:941
 msgid "Configure drawing tablets and stylus settings"
 msgstr "Seadista graafikatahvlid ja pliiatsid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1102
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:964
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:946
 msgid "Configure laptop touchpad behavior and gestures"
 msgstr "Seadista sülearvuti puutepadja käitumine ja žestid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1110
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:970
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:952
 msgid "Configure touchscreen behavior and calibration"
 msgstr "Seadista puuteekraani käitumine ja kalibreerimine"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1119
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:976
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:958
 msgid "Configure trash bin behavior and cleanup settings"
 msgstr "Seadista prügikasti käitumine ja tühjendamine"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1129
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:983
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:969
 msgid "Change desktop background image and slideshow settings"
 msgstr "Muuda töölaua taustapilti ja slaidiesituse seadeid"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1251
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:990
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:976
 msgid "Configure the system's landing page and default widgets."
 msgstr "Seadista süsteemi avaleht ja vaikevidinad."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 930
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:996
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:982
 msgid "Manage FireWire Audio Interfaces - FfadoMixer"
 msgstr "Halda FireWire-heliliideseid — FfadoMixer"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 932
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:998
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:984
 msgid "Control Panel for your FireWire Audio Interfaces."
 msgstr "FireWire-heliliideste juhtpaneel."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1148
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1004
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:990
 msgid "Access your files and folders."
 msgstr "Ava oma failid ja kaustad."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1157
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1010
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:996
 msgid ""
 "This program can transfer files between smartphones, tablets, and other "
 "computers. With it, you can, for example, use your smartphone as a wireless "
@@ -796,91 +776,79 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 497
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1016
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1002
 msgid "Access the command terminal."
 msgstr "Ava käsurea terminal."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 957
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1021
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1007
 msgid "Password Manager - KWalletManager"
 msgstr "Paroolihaldur - KWalletManager"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1174
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1023
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1009
 msgid "Tool for managing KDE wallets"
 msgstr "Tööriist KDE turvalaekade haldamiseks"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1182
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1030
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1016
 msgid "Add or remove programs installed on the system"
 msgstr "Lisa või eemalda süsteemi paigaldatud programme"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1188
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1035
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1021
 msgid "Connect to internet using Android"
 msgstr "Ühenda internetiga Androidi kaudu"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1196
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1042
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1028
 msgid "Connect to internet using iOS"
 msgstr "Ühenda internetiga iOS-i kaudu"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1053
-msgid "Reset display settings"
-msgstr "Lähtesta ekraani seaded"
-
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1056
-msgid ""
-"Restore the default resolution, position, refresh rate, scale and rotation "
-"of every monitor, on Wayland and Xorg"
-msgstr ""
-"Taasta Waylandis ja Xorgis kõigi monitoride vaikimisi eraldusvõime, asukoht, "
-"värskendussagedus, skaleerimine ja pööramine"
-
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 182
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1063
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1039
 msgid "Connect to Internet"
 msgstr "Ühenda internetiga"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 485
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1080
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1056
 msgid "Snapshots and backups"
 msgstr "Hetkepildid ja varukoopiad"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 486
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1081
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1057
 msgid "Create or activate restore points"
 msgstr "Loo või aktiveeri taastepunkte"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 997
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1087
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1063
 msgid "Biglinux Settings"
 msgstr "BigLinuxi seaded"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 998
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1088
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1064
 msgid "Simplify switching BigLinux operation."
 msgstr "Lihtsusta BigLinuxi töörežiimide vahetamist."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1228
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1098
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1074
 msgid "BigLinux Themes"
 msgstr "BigLinuxi teemad"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 52
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1101
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1077
 msgid ""
 "We provide complete configurations for you to select in an extremely simple "
 "way."
@@ -889,18 +857,18 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1261
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1113
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1089
 msgid "Configure feedback and usage report preferences."
 msgstr "Seadista tagasiside ja kasutusaruannete eelistused."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1271
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1120
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1096
 msgid "Configure automatic actions for when devices are connected."
 msgstr "Seadista seadmete ühendamisel käivituvad automaatsed toimingud."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1309
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1128
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1104
 msgid "Configure search and indexing options in Plasma."
 msgstr "Seadista Plasma otsingu ja indekseerimise valikud."
