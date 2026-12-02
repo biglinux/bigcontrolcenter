@@ -6,7 +6,6 @@ and generating program information similar to the original
 loop-search.sh and getappinfo.py scripts.
 """
 
-import gettext
 import glob
 import os
 import subprocess
@@ -16,12 +15,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gio
 
-# Setup translations
-lang_translations = gettext.translation(
-    "bigcontrolcenter", localedir="/usr/share/locale", fallback=True
-)
-lang_translations.install()
-_ = lang_translations.gettext
+from utils.i18n import _
 
 
 class AppFinder:

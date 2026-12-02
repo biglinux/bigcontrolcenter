@@ -2,7 +2,6 @@
 BigControlCenter - Application class
 """
 
-import gettext
 import json
 import logging
 import os
@@ -18,13 +17,7 @@ from ui.category_sidebar import CategorySidebar
 from ui.device_connection_dialog import DeviceConnectionDialog
 from ui.program_grid import ProgramGrid
 from utils.app_finder import AppFinder
-
-# Setup translations
-lang_translations = gettext.translation(
-    "bigcontrolcenter", localedir="/usr/share/locale", fallback=True
-)
-lang_translations.install()
-_ = lang_translations.gettext
+from utils.i18n import _
 
 logger = logging.getLogger(__name__)
 

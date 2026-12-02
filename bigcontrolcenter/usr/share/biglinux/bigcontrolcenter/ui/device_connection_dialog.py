@@ -3,20 +3,13 @@ BigControlCenter - Device Connection Dialog
 Provides information about connecting Android or iOS devices via USB tethering
 """
 
-import gettext
-
 import gi
 
 gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 from gi.repository import Adw, Gtk
 
-# Setup translations
-lang_translations = gettext.translation(
-    "bigcontrolcenter", localedir="/usr/share/locale", fallback=True
-)
-lang_translations.install()
-_ = lang_translations.gettext
+from utils.i18n import _
 
 
 class DeviceConnectionDialog:

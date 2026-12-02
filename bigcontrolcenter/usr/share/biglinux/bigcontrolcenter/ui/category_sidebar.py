@@ -2,7 +2,6 @@
 BigControlCenter - Category sidebar component
 """
 
-import gettext
 import os
 
 import gi
@@ -11,12 +10,7 @@ gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 from gi.repository import Gio, Gtk, Pango
 
-# Setup translations
-lang_translations = gettext.translation(
-    "bigcontrolcenter", localedir="/usr/share/locale", fallback=True
-)
-lang_translations.install()
-_ = lang_translations.gettext
+from utils.i18n import _
 
 
 class CategoryRow(Gtk.ListBoxRow):
