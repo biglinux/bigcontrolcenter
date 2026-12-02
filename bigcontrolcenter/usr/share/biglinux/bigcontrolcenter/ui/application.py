@@ -44,10 +44,20 @@ class BigControlCenterApp(Adw.Application):
 
         # Set up CSS provider for styling
         self.css_provider = Gtk.CssProvider()
-        self.css_provider.load_from_data(b"""
+        self.css_provider.load_from_string("""
             .status-bar {
                 border-top: 1px solid @borders;
                 padding: 6px 10px;
+            }
+            .background-as-view-bg-color {
+                background-color: var(--view-bg-color);
+            }
+            .icon-button-padded {
+                padding: 0px;
+            }
+            .icon-button-padded:hover {
+                background-color: transparent;
+                box-shadow: none;
             }
         """)
 
@@ -88,17 +98,6 @@ class BigControlCenterApp(Adw.Application):
         # Create the toast overlay for notifications (can be used for status messages)
         toast_overlay = Adw.ToastOverlay()
         toast_overlay.add_css_class("background-as-view-bg-color")
-
-        # Add transparent background style to CSS provider
-        css_data = (
-            self.css_provider.to_string()
-            + """
-            .background-as-view-bg-color {
-            background-color: var(--view-bg-color);
-            }
-        """
-        )
-        self.css_provider.load_from_data(css_data.encode())
         self.window.set_content(toast_overlay)
 
         # Create the main layout with NavigationSplitView as the primary structure
@@ -124,22 +123,7 @@ class BigControlCenterApp(Adw.Application):
         app_icon_button.set_tooltip_text(_("About Control Center"))
         app_icon = Gtk.Image.new_from_icon_name("bigcontrolcenter")
         app_icon.set_pixel_size(25)  # Larger icon size
-        # Create css to after apply 5px padding left and right
         app_icon_button.add_css_class("icon-button-padded")
-        self.css_provider.load_from_data(
-            (
-                self.css_provider.to_string()
-                + """
-            .icon-button-padded {
-            padding: 0px;
-            }
-            .flat:hover {
-            background-color: transparent;
-            box-shadow: none;
-            }
-        """
-            ).encode()
-        )
 
         app_icon_button.set_child(app_icon)
         app_icon_button.add_css_class("flat")

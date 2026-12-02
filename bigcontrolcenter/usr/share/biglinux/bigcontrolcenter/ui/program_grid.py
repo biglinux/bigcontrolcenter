@@ -24,7 +24,7 @@ class ProgramGrid(Gtk.Box):
 
         # Add CSS for program buttons - remove background and frames
         css_provider = Gtk.CssProvider()
-        css_provider.load_from_data(b"""
+        css_provider.load_from_string("""
             .program-button {
             background: none;
             padding: 8px;

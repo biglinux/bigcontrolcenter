@@ -35,7 +35,7 @@ class CategorySidebar(Gtk.Box):
 
         # Create and load CSS for active category styling
         css_provider = Gtk.CssProvider()
-        css_provider.load_from_data(b"""
+        css_provider.load_from_string("""
             .active-category {
                 background-color: alpha(currentColor, 0.1);
                 border-radius: 6px;
