@@ -152,6 +152,7 @@ class CategorySidebar(Gtk.Box):
         """Add a single category row to the list box"""
         # Use our custom row class that stores the category name
         row = CategoryRow(category["name"])
+        row.update_property([Gtk.AccessibleProperty.LABEL], [category["label"]])
 
         self.list_box.append(row)
 
