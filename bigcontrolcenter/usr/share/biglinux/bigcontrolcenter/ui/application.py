@@ -168,7 +168,9 @@ class BigControlCenterApp(Adw.Application):
         # Create search entry (always visible, not hidden)
         self.search_entry = Gtk.SearchEntry()
         self.search_entry.set_placeholder_text(_("Search..."))
-        self.search_entry.update_property([Gtk.AccessibleProperty.LABEL], [_("Search...")])
+        self.search_entry.update_property(
+            [Gtk.AccessibleProperty.LABEL], [_("Search...")]
+        )
         self.search_entry.connect("search-changed", self.on_search_changed)
         self.search_entry.set_visible(True)  # Always visible
         self.search_entry.set_hexpand(False)
