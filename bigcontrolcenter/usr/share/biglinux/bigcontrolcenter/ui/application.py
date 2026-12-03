@@ -70,9 +70,11 @@ class BigControlCenterApp(Adw.Application):
     def on_activate(self, app):
         """Callback for application activation"""
 
-        # A second launch reaches this instance: raise the open window.
+        # A second launch reaches this instance: raise the open window, with
+        # the tools installed or removed since it opened.
         window = self.get_active_window()
         if window is not None:
+            self.load_programs()
             window.present()
             return
 
