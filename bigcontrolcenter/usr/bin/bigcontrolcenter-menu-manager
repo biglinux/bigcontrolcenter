@@ -28,7 +28,7 @@ MENU_FILES=("biglinux-config.desktop" "big-reset.desktop" "org.biglinux.welcome.
 "kdesettings.desktop" "org.kde.kuserfeedback-console.desktop" "gsmartcontrol.desktop" 
 "bootsplash-manager.desktop" "gnome-alsamixer.desktop" "appimagelaunchersettings.desktop" 
 "org.kde.ksystemlog.desktop" "org.kde.filelight.desktop" "klassy-settings.desktop" 
-"firewall-config.desktop" "qefientrymanager.desktop" "biglinux-settings.desktop" "br.com.biglinux-settings.desktop" "org.ffado.FfadoMixer.desktop"
+"firewall-config.desktop" "qefientrymanager.desktop" "br.com.biglinux-settings.desktop" "org.ffado.FfadoMixer.desktop"
 "stoken-gui-small.desktop" "stoken-gui.desktop" "org.fcitx.Fcitx5.desktop" "br.com.biglinux.bighardwareinfo.desktop"
 "br.com.biglinux.drivermanager.desktop")
 
@@ -60,6 +60,10 @@ clean_menu() {
             fi
         fi
     done
+
+    # Left behind by biglinux-settings, which big-system-config replaced with
+    # br.com.biglinux-settings.desktop and the same biglinux-settings command.
+    rm -f "$bigdir/biglinux-settings.desktop"
 
     # Hide the unknown category from the menu
     if ! grep -q NoDisplay=true /usr/share/desktop-directories/kf5-unknown.directory ; then 
