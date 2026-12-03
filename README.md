@@ -29,8 +29,8 @@
 
 ### Requirements
 - Python 3.8+
-- GTK 4.12+
-- libadwaita 1+
+- GTK 4.16+
+- libadwaita 1.6+
 - PyGObject
 - BigLinux (recommended, but can run on other Linux distros with dependencies)
 
