@@ -5,10 +5,10 @@ export TEXTDOMAINDIR="/usr/share/locale"
 export TEXTDOMAIN=bigcontrolcenter
 
 # fuser prints the PIDs holding the device, separated by spaces.
-webcam_pids=$(fuser /dev/video0 2> /dev/null)
+read -ra webcam_pids <<<"$(fuser /dev/video0 2> /dev/null)"
 WEBCAM_BUSY=""
-if [[ -n ${webcam_pids// /} ]]; then
-    WEBCAM_BUSY=$(ps -o comm= -p "$(echo $webcam_pids | tr ' ' ',')" | sort -u | paste -sd ' ')
+if ((${#webcam_pids[@]})); then
+    WEBCAM_BUSY=$(IFS=,; ps -o comm= -p "${webcam_pids[*]}" | sort -u | paste -sd ' ')
 fi
 
 if [ "$WEBCAM_BUSY" = "" ]; then
