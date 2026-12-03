@@ -2,7 +2,7 @@
 
 ![BigLinux](https://img.shields.io/badge/BigLinux-Control%20Center-blue?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&style=flat-square)
-![GTK4](https://img.shields.io/badge/GTK-4.0%2B-green?logo=gnome&style=flat-square)
+![GTK4](https://img.shields.io/badge/GTK-4.12%2B-green?logo=gnome&style=flat-square)
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
 > **A modern, beautiful, and fast control center for BigLinux, built with Python, GTK4, and Adwaita.**
@@ -29,7 +29,7 @@
 
 ### Requirements
 - Python 3.8+
-- GTK 4.0+
+- GTK 4.12+
 - libadwaita 1+
 - PyGObject
 - BigLinux (recommended, but can run on other Linux distros with dependencies)
