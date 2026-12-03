@@ -9,7 +9,8 @@ read -ra webcam_pids <<<"$(fuser /dev/video0 2> /dev/null)"
 WEBCAM_BUSY=""
 if ((${#webcam_pids[@]})); then
     WEBCAM_BUSY=$(IFS=,; ps -o comm= -p "${webcam_pids[*]}" | sort -u | paste -sd ' ')
-    # A process may have no name; the camera is still taken.
+    # The holder may have exited since fuser, or /proc hides it; the camera
+    # was still taken.
     [[ -n ${WEBCAM_BUSY// /} ]] || WEBCAM_BUSY="PID ${webcam_pids[*]}"
 fi
 
