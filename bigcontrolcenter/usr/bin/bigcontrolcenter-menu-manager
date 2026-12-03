@@ -54,8 +54,11 @@ clean_menu() {
 
         # If the executable file no longer exists, remove the desktop file
         if [[ ! -e "/usr/share/applications/$i" ]]; then
-            EXEC="$(type -p "$(grep -m1 -oP '^Exec=[[:space:]]*\K[^[:space:]]+' "$bigdir/$i" 2> /dev/null)")"
-            if [[ -z "$EXEC" ]]; then
+            # The program may be quoted, as the Desktop Entry spec allows.
+            program=$(grep -m1 -oP '^Exec=[[:space:]]*\K("[^"]+"|[^[:space:]]+)' "$bigdir/$i" 2> /dev/null)
+            program=${program#\"}
+            program=${program%\"}
+            if [[ -z $(type -p "$program") ]]; then
                 rm -f "$bigdir/$i" 2> /dev/null
             fi
         fi
