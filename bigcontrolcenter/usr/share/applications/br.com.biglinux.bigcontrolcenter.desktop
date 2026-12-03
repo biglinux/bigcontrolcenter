@@ -1,0 +1,8 @@
+[Desktop Entry]
+# The window's Wayland app id, for the icon KWin shows in Alt+Tab;
+# bigcontrolcenter.desktop is the one in the menu.
+Type=Application
+Name=Control Center
+Exec=bigcontrolcenter
+Icon=bigcontrolcenter
+NoDisplay=true
