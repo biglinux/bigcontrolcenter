@@ -1,4 +1,4 @@
 #!/bin/bash 
 
-cd /usr/share/bigbashview/bcc/apps/waydroid/
+cd /usr/share/bigbashview/bcc/apps/waydroid/ || exit
 bigbashview index.sh.htm -i icon.png -s 780x640

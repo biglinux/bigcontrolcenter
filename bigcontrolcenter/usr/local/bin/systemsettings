@@ -9,8 +9,16 @@ else
     if [[ "$1" = "kcm_kscreen" ]] && [[ -z $2 ]]; then
         kcmshell6 kcm_nightlight kcm_kwinscreenedges kcm_kscreen
     elif [[ "$1" = "kcm_networkmanagement" ]]; then
-        kcmshell6 $(echo $* | sed 's|--args --args|--args|g')
+        # The network applet passes --args twice; kcmshell6 takes it once.
+        args=()
+        for arg in "$@"; do
+            if [[ $arg == --args && ${args[-1]-} == --args ]]; then
+                continue
+            fi
+            args+=("$arg")
+        done
+        kcmshell6 "${args[@]}"
     else
-        kcmshell6 $*
+        kcmshell6 "$@"
     fi
 fi

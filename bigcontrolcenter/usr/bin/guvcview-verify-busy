@@ -4,7 +4,12 @@
 export TEXTDOMAINDIR="/usr/share/locale"
 export TEXTDOMAIN=bigcontrolcenter
 
-WEBCAM_BUSY="$(ps ax | grep $(fuser /dev/video0 2> /dev/null) | grep -v grep | awk '{print $5}')"
+# fuser prints the PIDs holding the device, separated by spaces.
+webcam_pids=$(fuser /dev/video0 2> /dev/null)
+WEBCAM_BUSY=""
+if [[ -n ${webcam_pids// /} ]]; then
+    WEBCAM_BUSY=$(ps -o comm= -p "$(echo $webcam_pids | tr ' ' ',')" | sort -u | paste -sd ' ')
+fi
 
 if [ "$WEBCAM_BUSY" = "" ]; then
     guvcview
