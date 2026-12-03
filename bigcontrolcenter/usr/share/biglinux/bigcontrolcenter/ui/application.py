@@ -315,6 +315,9 @@ class BigControlCenterApp(Adw.Application):
         # Update which categories are visible based on program availability
         if hasattr(self, "category_sidebar"):
             self.category_sidebar.update_categories_visibility(self.programs)
+            # A category emptied since the window opened is now hidden.
+            if self.current_category not in self.category_sidebar.non_empty_categories:
+                self.category_sidebar.select_initial_category()
 
         self.filter_programs()
         self.set_status_message("")
