@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
 
-cd /usr/share/biglinux/bigcontrolcenter/
+cd /usr/share/biglinux/bigcontrolcenter/ || exit
 
 exec python main.py

@@ -2,7 +2,6 @@
 BigControlCenter - Category sidebar component
 """
 
-import gettext
 import os
 
 import gi
@@ -11,12 +10,7 @@ gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 from gi.repository import Gio, Gtk, Pango
 
-# Setup translations
-lang_translations = gettext.translation(
-    "bigcontrolcenter", localedir="/usr/share/locale", fallback=True
-)
-lang_translations.install()
-_ = lang_translations.gettext
+from utils.i18n import _
 
 
 class CategoryRow(Gtk.ListBoxRow):
@@ -29,7 +23,6 @@ class CategoryRow(Gtk.ListBoxRow):
         self.set_activatable(True)
         # Add CSS class for styling
         self.add_css_class("category-row")
-        # Remove the problematic line that was trying to set background color directly
 
 
 class CategorySidebar(Gtk.Box):
@@ -41,7 +34,7 @@ class CategorySidebar(Gtk.Box):
 
         # Create and load CSS for active category styling
         css_provider = Gtk.CssProvider()
-        css_provider.load_from_data(b"""
+        css_provider.load_from_string("""
             .active-category {
                 background-color: alpha(currentColor, 0.1);
                 border-radius: 6px;
@@ -158,6 +151,7 @@ class CategorySidebar(Gtk.Box):
         """Add a single category row to the list box"""
         # Use our custom row class that stores the category name
         row = CategoryRow(category["name"])
+        row.update_property([Gtk.AccessibleProperty.LABEL], [category["label"]])
 
         self.list_box.append(row)
 
@@ -179,9 +173,13 @@ class CategorySidebar(Gtk.Box):
         # First try to select "Star" if it has apps
         if "Star" in self.non_empty_categories:
             self._on_category_selected("Star")
-        # Otherwise select the first non-empty category
-        elif len(self.non_empty_categories) > 0:
-            self._on_category_selected(next(iter(self.non_empty_categories)))
+        # Otherwise the first category in the sidebar that has programs; the
+        # set also holds desktop categories that have no row.
+        else:
+            for category in self.categories:
+                if category["name"] in self.non_empty_categories:
+                    self._on_category_selected(category["name"])
+                    break
 
     def update_categories_visibility(self, programs):
         """Update which categories are visible based on program availability"""
@@ -244,10 +242,13 @@ class CategorySidebar(Gtk.Box):
         """Handle category selection"""
         # Update UI to show active category
         for name, row in self.category_rows.items():
-            if name == category_name:
+            active = name == category_name
+            if active:
                 row.add_css_class("active-category")
             else:
                 row.remove_css_class("active-category")
+            # GTK stores this boolean state as an int GValue.
+            row.update_state([Gtk.AccessibleState.SELECTED], [int(active)])
 
         # Update application state
         self.app.set_category(category_name)

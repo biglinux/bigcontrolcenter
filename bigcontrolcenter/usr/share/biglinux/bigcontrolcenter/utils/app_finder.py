@@ -6,7 +6,6 @@ and generating program information similar to the original
 loop-search.sh and getappinfo.py scripts.
 """
 
-import gettext
 import glob
 import os
 import subprocess
@@ -16,12 +15,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gio
 
-# Setup translations
-lang_translations = gettext.translation(
-    "bigcontrolcenter", localedir="/usr/share/locale", fallback=True
-)
-lang_translations.install()
-_ = lang_translations.gettext
+from utils.i18n import _
 
 
 class AppFinder:
@@ -354,7 +348,6 @@ class AppFinder:
     def _find_static_desktop_files(self):
         """Return a list of static desktop files paths based on the shell script"""
         static_files = [
-            "/usr/share/applications/big-store.desktop",
             "/usr/share/applications/org.biglinux.welcome.desktop",
             "/usr/share/applications/bigcontrolcenter/pavucontrol-qt.desktop",
             "/usr/share/applications/bigcontrolcenter/me.timschneeberger.jdsp4linux.desktop",
@@ -374,6 +367,9 @@ class AppFinder:
             "/usr/share/applications/br.com.biglinux.bighardwareinfo.desktop",
             "/usr/share/applications/big-kernel-manager.desktop",
             "/usr/share/applications/br.com.biglinux.networkinfo.desktop",
+            "/usr/share/applications/br.com.biglinux.BtrfsSnapshot.desktop",
+            "/usr/share/applications/br.com.biglinux.FreeSpace.desktop",
+            "/usr/share/applications/com.bigcommunity.BigSound.desktop",
             "/usr/share/applications/org.kde.kwalletmanager.desktop",
             "/usr/share/applications/org.ffado.FfadoMixer.desktop",
             "/usr/share/applications/stoken-gui.desktop",
@@ -628,10 +624,6 @@ class AppFinder:
             {
                 "app_id": "systemsettings",
                 "app_name": _("KDE Control Center"),
-                "app_categories": "System",
-            },
-            {
-                "app_id": "big-store",
                 "app_categories": "System",
             },
             {
@@ -906,6 +898,13 @@ class AppFinder:
                 "app_categories": "Personalization",
             },
             {
+                "app_id": "kcm_plasmalogin",
+                "app_description": _(
+                    "Configure the login screen appearance and behavior"
+                ),
+                "app_categories": "Personalization",
+            },
+            {
                 "app_id": "kcm_smserver",
                 "app_name": _("Desktop Session"),
                 "app_exec": "kcmshell6 kcm_smserver",
@@ -1052,6 +1051,18 @@ class AppFinder:
                 "app_categories": "Star System",
             },
             {
+                "app_id": "br.com.biglinux.BtrfsSnapshot",
+                "app_categories": "Star System",
+            },
+            {
+                "app_id": "br.com.biglinux.FreeSpace",
+                "app_categories": "System",
+            },
+            {
+                "app_id": "com.bigcommunity.BigSound",
+                "app_categories": "Multimedia",
+            },
+            {
                 "app_id": "timeshift-gtk",
                 "app_name": _("Snapshots and backups"),
                 "app_description": _("Create or activate restore points"),
@@ -1059,7 +1070,7 @@ class AppFinder:
                 "app_categories": "Star System",
             },
             {
-                "app_id": "biglinux-settings",
+                "app_id": "br.com.biglinux-settings",
                 "app_name": _("Biglinux Settings"),
                 "app_description": _("Simplify switching BigLinux operation."),
                 "app_icon": "biglinux-settings",

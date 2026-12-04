@@ -1,0 +1,7 @@
+src = ["bigcontrolcenter/usr/share/biglinux/bigcontrolcenter"]
+
+[lint]
+extend-select = ["TID251"]
+
+[lint.flake8-tidy-imports.banned-api]
+"gettext.translation".msg = "Use _ from utils.i18n, which loads the catalog once."

@@ -28,7 +28,7 @@ MENU_FILES=("biglinux-config.desktop" "big-reset.desktop" "org.biglinux.welcome.
 "kdesettings.desktop" "org.kde.kuserfeedback-console.desktop" "gsmartcontrol.desktop" 
 "bootsplash-manager.desktop" "gnome-alsamixer.desktop" "appimagelaunchersettings.desktop" 
 "org.kde.ksystemlog.desktop" "org.kde.filelight.desktop" "klassy-settings.desktop" 
-"firewall-config.desktop" "qefientrymanager.desktop" "biglinux-settings.desktop" "org.ffado.FfadoMixer.desktop"
+"firewall-config.desktop" "qefientrymanager.desktop" "br.com.biglinux-settings.desktop" "org.ffado.FfadoMixer.desktop"
 "stoken-gui-small.desktop" "stoken-gui.desktop" "org.fcitx.Fcitx5.desktop" "br.com.biglinux.bighardwareinfo.desktop"
 "br.com.biglinux.drivermanager.desktop")
 
@@ -54,12 +54,19 @@ clean_menu() {
 
         # If the executable file no longer exists, remove the desktop file
         if [[ ! -e "/usr/share/applications/$i" ]]; then
-            EXEC="$(type -p $(grep -m1 -oP '^Exec=\K[^ ]+' "$bigdir/$i" 2> /dev/null))"
-            if [[ -z "$EXEC" ]]; then
+            # The program may be quoted, as the Desktop Entry spec allows.
+            program=$(grep -m1 -oP '^Exec=[[:space:]]*\K("[^"]+"|[^[:space:]]+)' "$bigdir/$i" 2> /dev/null)
+            program=${program#\"}
+            program=${program%\"}
+            if [[ -z $(type -p "$program") ]]; then
                 rm -f "$bigdir/$i" 2> /dev/null
             fi
         fi
     done
+
+    # Left behind by biglinux-settings, which big-system-config replaced with
+    # br.com.biglinux-settings.desktop and the same biglinux-settings command.
+    rm -f "$bigdir/biglinux-settings.desktop"
 
     # Hide the unknown category from the menu
     if ! grep -q NoDisplay=true /usr/share/desktop-directories/kf5-unknown.directory ; then 
@@ -67,8 +74,7 @@ clean_menu() {
     fi
 
     # Fix permissions
-    cd "$bigdir"
-    chmod 644 *.desktop 2> /dev/null
+    chmod 644 "$bigdir"/*.desktop 2> /dev/null
 
     # Fix specific files
     if [ -e "/usr/share/applications/bigcontrolcenter/org.kde.ksystemlog.desktop" ]; then
