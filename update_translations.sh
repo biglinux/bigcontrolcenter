@@ -24,7 +24,11 @@ xgettext --files-from=files_to_translate.txt \
 	--add-comments=Note:
 
 echo "Generating Shell file list..."
-find bigcontrolcenter -name "*.sh" -o -name "*.sh.htm" | sort >shell_files_to_translate.txt
+# Scripts in usr/bin carry no extension.
+{
+	find bigcontrolcenter -name "*.sh" -o -name "*.sh.htm"
+	grep -l '\$"' bigcontrolcenter/usr/bin/*
+} | sort >shell_files_to_translate.txt
 
 echo "Extracting Shell strings to $POT_FILE..."
 # Extract Shell strings and join
