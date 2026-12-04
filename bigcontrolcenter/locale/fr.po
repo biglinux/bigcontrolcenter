@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: BigControlCenter 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:35-0300\n"
+"POT-Creation-Date: 2026-12-04 15:25-0300\n"
 "PO-Revision-Date: 2026-10-03 06:33-0300\n"
 "Last-Translator: OpenAI\n"
 "Language-Team: fr\n"
@@ -14,9 +14,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:84
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:161
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:431
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:95
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:146
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:422
 msgid "Control Center"
 msgstr "Centre de contrôle"
 
@@ -28,45 +28,46 @@ msgstr "À propos du Centre de contrôle"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 272
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:169
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:154
 msgid "Categories"
 msgstr "Catégories"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 283
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:180
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:165
 msgid "Programs"
 msgstr "Programmes"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:185
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:170
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:172
 msgid "Search..."
 msgstr "Rechercher..."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:216
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:204
 msgid "No Results Found"
 msgstr "Aucun résultat trouvé"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:217
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:205
 msgid "Try a different search"
 msgstr "Essayer une recherche différente"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 464
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:408
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:399
 #, python-brace-format
 msgid "Executing special command: {0}"
 msgstr "Exécution de la commande spéciale : {0}"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 468
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:412
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:403
 #, python-brace-format
 msgid "Launching: {0}"
 msgstr "Lancement : {0}"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 471
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:415
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:406
 #, python-brace-format
 msgid "Error launching program: {0}"
 msgstr "Erreur de lancement du programme : {0}"
@@ -75,67 +76,67 @@ msgstr "Erreur de lancement du programme : {0}"
 # line: 563
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 569
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:433
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:439
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:424
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:430
 msgid "BigLinux Team"
 msgstr "Équipe BigLinux"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py,
 # line: 568
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:438
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/application.py:429
 msgid "© 2025 BigLinux Team"
 msgstr "© 2025 Équipe BigLinux"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:82
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:75
 msgid "Main"
 msgstr "Général"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:88
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:81
 msgid "Network and Internet"
 msgstr "Réseau et Internet"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:94
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:87
 msgid "Phone"
 msgstr "Téléphone"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:100
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:93
 msgid "Customize"
 msgstr "Personnaliser"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:106
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:99
 msgid "Region and Language"
 msgstr "Région et langue"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:112
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:105
 msgid "Multimedia"
 msgstr "Multimédia"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:118
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:111
 msgid "Accounts"
 msgstr "Comptes"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:124
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:117
 msgid "Devices"
 msgstr "Appareils"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:130
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:123
 msgid "System"
 msgstr "Système"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:136
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:129
 msgid "About"
 msgstr "À propos"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:142
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/category_sidebar.py:135
 msgid "Other"
 msgstr "Autres"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:30
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:23
 msgid "Using Your Android Device's Internet on Linux via USB"
 msgstr ""
 "Partager la connexion Internet de votre appareil Android avec Linux via USB"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:33
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:26
 msgid ""
 "Connect your Android smartphone to the Linux computer using a USB cable."
 msgstr ""
@@ -144,7 +145,7 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py,
 # line: 40
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:36
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:29
 msgid ""
 "On your smartphone, open 'Settings' and navigate to 'Network & Internet' or "
 "'Connections & Sharing'."
@@ -152,14 +153,14 @@ msgstr ""
 "Sur votre smartphone, ouvrez « Paramètres » et accédez à « Réseau et "
 "Internet » ou « Connexions et partage »."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:39
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:32
 msgid "Look for 'USB Tethering', 'USB Tether', or similar terms and enable it."
 msgstr ""
 "Recherchez une option comme « Partage de connexion USB » ou « Modem USB » et "
 "activez-la."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:43
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:62
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:36
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:55
 msgid ""
 "This will automatically establish the internet connection on your Linux "
 "computer without requiring any additional configuration."
@@ -167,7 +168,7 @@ msgstr ""
 "Cela établira automatiquement la connexion Internet sur votre ordinateur "
 "Linux sans nécessiter de configuration supplémentaire."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:46
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:39
 msgid ""
 "If your Android device is not connected to Wi-Fi and is using cellular data, "
 "this tethering will consume data from your cellular plan. To avoid data "
@@ -180,23 +181,23 @@ msgstr ""
 "Android est connecté à un réseau Wi-Fi avant d'activer le partage de "
 "connexion."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:53
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:46
 msgid "Using Your iOS Device's Internet on Linux via USB"
 msgstr ""
 "Partager la connexion Internet de votre appareil iOS avec Linux via USB"
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:55
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:48
 msgid "Connect your iOS device to the Linux computer using a USB cable."
 msgstr ""
 "Connectez votre appareil iOS à l'ordinateur Linux à l'aide d'un câble USB."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:56
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:49
 msgid "On your iOS device, go to 'Settings', then select 'Personal Hotspot'."
 msgstr ""
 "Sur votre appareil iOS, allez dans « Réglages », puis sélectionnez « Partage "
 "de connexion »."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:58
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:51
 msgid ""
 "Enable 'Allow Others to Join'. This may automatically enable 'USB Tethering' "
 "if a USB connection is detected."
@@ -204,7 +205,7 @@ msgstr ""
 "Activez « Autoriser d’autres utilisateurs ». Le partage de connexion USB "
 "peut alors s’activer automatiquement si une connexion USB est détectée."
 
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:65
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/ui/device_connection_dialog.py:58
 msgid ""
 "If your iOS device is not connected to Wi-Fi and is using cellular data, "
 "this tethering will consume data from your cellular plan. To avoid data "
@@ -232,85 +233,85 @@ msgstr "Fermer"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 20
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:468
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:464
 msgid "Configure AppimageLauncher"
 msgstr "Configurer AppImageLauncher"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 21
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:471
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:467
 msgid "Choose the behavior of programs available in .appimage"
 msgstr "Choisir le comportement des programmes au format .appimage"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 461
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:478
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:474
 msgid "Search for Zeroconf servers"
 msgstr "Rechercher des serveurs Zeroconf"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 91
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:493
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:489
 msgid "Expand device support"
 msgstr "Élargir la prise en charge des appareils"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 528
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:498
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:494
 msgid "Detailed information about your computer"
 msgstr "Informations détaillées sur votre ordinateur"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 536
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:503
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:499
 msgid "System foundation and video card support"
 msgstr "Noyau du système et prise en charge des cartes graphiques"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 36
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:508
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:504
 msgid "Restore program configuration"
 msgstr "Restaurer la configuration du programme"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 82
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:513
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:509
 msgid "Search for SSH servers"
 msgstr "Rechercher des serveurs SSH"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 87
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:519
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:515
 msgid "Search for VNC servers"
 msgstr "Rechercher des serveurs VNC"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 568
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:525
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:521
 msgid "Cross-platform buildsystem"
 msgstr "Système de compilation multiplateforme"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 513
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:534
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:530
 msgid "Advanced Firewall Settings"
 msgstr "Paramètres avancés du pare-feu"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 115
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:547
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:543
 msgid "Advanced Audio Manager - Alsamixer"
 msgstr "Gestionnaire audio avancé - Alsamixer"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 520
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:553
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:549
 msgid "JamesDSP improving music and audio quality"
 msgstr "JamesDSP améliore la qualité de la musique et du son"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 522
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:555
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:551
 msgid ""
 "Enhance your sound with equalizer, bass boost, surround, and other effects."
 msgstr ""
@@ -319,43 +320,43 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 590
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:561
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:557
 msgid "Partition or Format"
 msgstr "Partitionner ou formater"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 600
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:566
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:562
 msgid "HP Printers"
 msgstr "Imprimantes HP"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 602
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:567
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:563
 msgid "Check status, ink level, and maintenance."
 msgstr "Vérifier l'état, le niveau d'encre et la maintenance."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 608
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:572
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:568
 msgid "HP Scanners"
 msgstr "Scanners HP"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 610
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:573
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:569
 msgid "Configure and use HP scanning devices"
 msgstr "Configurer et utiliser les scanners HP"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 616
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:579
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:575
 msgid "Configure Kvantum Theme"
 msgstr "Configurer le thème Kvantum"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 619
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:581
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:577
 msgid ""
 "For Kvantum configuration to work, apply the Kvantum theme in 'Application "
 "Style'."
@@ -365,43 +366,43 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 626
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:587
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:583
 msgid "USB Device Formatter"
 msgstr "Outil de formatage de périphériques USB"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 628
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:589
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:585
 msgid "Format a USB device"
 msgstr "Formater un périphérique USB"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 634
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:595
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:591
 msgid "USB Image Writer"
 msgstr "Graveur d'images USB"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 636
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:597
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:593
 msgid "Create a bootable USB device"
 msgstr "Créer un périphérique USB amorçable"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 481
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:603
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:599
 msgid "Storage Usage"
 msgstr "Utilisation du stockage"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 523
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:616
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:612
 msgid "Sound and microphone"
 msgstr "Son et microphone"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 524
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:618
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:614
 msgid "Configure or change audio input and output devices. (Ex: HDMI)"
 msgstr ""
 "Configurer ou modifier les périphériques d'entrée et de sortie audio (par "
@@ -409,31 +410,31 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 544
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:624
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:620
 msgid "Printers"
 msgstr "Imprimantes"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 545
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:625
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:621
 msgid "Install, configure or remove printers."
 msgstr "Installer, configurer ou supprimer des imprimantes"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 551
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:630
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:626
 msgid "KDE Control Center"
 msgstr "Centre de contrôle KDE"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 148
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:639
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:631
 msgid "Configure webcam or capture card"
 msgstr "Configurer la webcam ou la carte de capture"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 705
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:641
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:633
 msgid "Adjust settings and control webcams or video capture devices"
 msgstr ""
 "Ajuster les paramètres et contrôler les webcams ou les périphériques de "
@@ -441,7 +442,7 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 715
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:649
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:641
 msgid "Configure accessibility options for users with special needs"
 msgstr ""
 "Configurer les options d'accessibilité pour les utilisateurs ayant des "
@@ -449,13 +450,13 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 211
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:655
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:647
 msgid "Virtual desktops and activities"
 msgstr "Bureaux virtuels et activités"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 725
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:658
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:650
 msgid ""
 "Create more than one virtual work environment by switching between them."
 msgstr ""
@@ -464,13 +465,13 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 735
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:665
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:657
 msgid "Manage applications that start automatically on login"
 msgstr "Gérer les applications qui se lancent automatiquement à la connexion"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 745
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:672
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:664
 msgid ""
 "Enabling search can consume significant memory and processing resources. "
 "This may cause the system to slow down, depending on the number of user "
@@ -482,43 +483,43 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 754
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:678
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:670
 msgid "Connect and manage Bluetooth devices"
 msgstr "Connecter et gérer les périphériques Bluetooth"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 763
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:684
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:676
 msgid "Manage Thunderbolt devices and security settings"
 msgstr "Gérer les appareils Thunderbolt et les paramètres de sécurité"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 772
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:690
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:682
 msgid "Adjust date, time and timezone."
 msgstr "Ajuster la date, l'heure et le fuseau horaire."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 781
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:696
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:688
 msgid "Customize the color scheme of your desktop environment"
 msgstr "Personnaliser le modèle de couleurs de l'environnement de bureau"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 791
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:703
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:695
 msgid "Select which applications to use for specific tasks"
 msgstr "Choisir les applications à utiliser pour des tâches spécifiques"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 800
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:709
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:701
 msgid "Change mouse cursor appearance and themes"
 msgstr "Modifier l'apparence et les thèmes du curseur de la souris"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 809
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:715
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:707
 msgid "Configure default paths for documents, downloads and other folders"
 msgstr ""
 "Configurer les chemins par défaut pour les documents, les téléchargements et "
@@ -526,100 +527,100 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 819
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:722
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:714
 msgid "Change the visual appearance of the Plasma desktop"
 msgstr "Modifier l'apparence visuelle du bureau Plasma"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 829
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:729
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:721
 msgid "Configure which applications open specific file types"
 msgstr ""
 "Configurer les applications qui ouvrent des types de fichiers spécifiques"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 848
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:735
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:727
 msgid "Manage permissions for Flatpak applications"
 msgstr "Gérer les autorisations pour les applications Flatpak"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 857
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:751
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:743
 msgid "Install and configure system fonts and typography settings"
 msgstr ""
 "Installer et configurer les polices système et les paramètres de typographie"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 866
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:757
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:749
 msgid "Configure game controllers and joysticks"
 msgstr "Configurer les manettes de jeu et les joysticks"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 875
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:763
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:755
 msgid "Change the icon theme used throughout the system"
 msgstr "Changer le thème d'icônes utilisé dans tout le système."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 895
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:774
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:766
 msgid "Configure digital camera integration with your system"
 msgstr ""
 "Configurer l'intégration de l'appareil photo numérique avec votre système."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 905
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:781
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:773
 msgid "Manage system services running in the background"
 msgstr "Gérer les services système s'exécutant en arrière-plan"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 914
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:788
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:780
 msgid "Layout settings, shortcuts and other options."
 msgstr "Paramètres de disposition, raccourcis et autres options"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 923
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:799
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:791
 msgid "Configure monitors, resolution, and screen arrangement"
 msgstr "Configurer les écrans, la résolution et leur disposition"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 930
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:805
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:797
 msgid "Window Decorations"
 msgstr "Décorations de fenêtres"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 933
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:807
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:799
 msgid "Change the appearance of window title bars and borders"
 msgstr "Modifier l'apparence des barres de titre et des bordures des fenêtres."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 943
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:815
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:807
 msgid "Configure visual effects and animations for the desktop"
 msgstr "Configurer les effets visuels et les animations pour le bureau"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 952
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:822
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:814
 msgid "Configure how windows behave and interact"
 msgstr "Configurer le comportement et l'interaction des fenêtres."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 961
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:829
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:821
 msgid "Configure mouse sensitivity, buttons and behavior"
 msgstr "Configurer la sensibilité de la souris, les boutons et le comportement"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 971
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:836
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:828
 msgid ""
 "Advanced network configuration (VPN, WiFi, Wired, Static IP, PPPoE, ADSL, "
 "wired network, mobile broadband and others)."
@@ -629,110 +630,111 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 790
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:846
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:838
 msgid "QEFI Entry Manager"
 msgstr "Gestionnaire d’entrées de démarrage — QEFI"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 792
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:848
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:840
 msgid "Manage and configure boot entries for UEFI systems"
 msgstr "Gérer et configurer les entrées de démarrage pour les systèmes UEFI"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 988
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:855
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:847
 msgid "Configure system and application notifications"
 msgstr "Configurer les notifications système et d'application"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 994
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:864
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:856
 msgid "Boot Screen"
 msgstr "Animation de démarrage"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 997
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:866
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:858
 msgid "Change the splash screen shown during system startup"
 msgstr "Modifier l'animation affichée pendant le démarrage du système"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1006
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:874
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:866
 msgid "Configure energy saving and battery settings"
 msgstr "Configurer les paramètres d'économie d'énergie et de batterie"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1015
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:880
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:872
 msgid "Configure network proxy settings for internet access"
 msgstr "Configurer les paramètres du proxy réseau pour l'accès à Internet."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1024
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:886
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:878
 msgid "Manage the history of recently accessed files"
 msgstr "Gérer l'historique des fichiers récemment consultés"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1032
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:891
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:883
 msgid "Configure language, region, and format settings"
 msgstr "Configurer les paramètres de langue, de région et de format"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1041
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:897
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:889
 msgid "Configure screen locking settings and appearance"
 msgstr "Configurer les paramètres de verrouillage de l'écran et son apparence"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1051
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:904
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:896
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:903
 msgid "Configure the login screen appearance and behavior"
 msgstr "Configurer l'apparence et le comportement de l'écran de connexion."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1058
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:910
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:909
 msgid "Desktop Session"
 msgstr "Session de bureau"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1060
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:912
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:911
 msgid "Configure session startup and shutdown behavior"
 msgstr "Configurer le comportement de démarrage et d'arrêt de la session"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1068
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:918
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:917
 msgid "Configure sound effects for system events"
 msgstr "Configurer les effets sonores pour les événements système"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1077
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:929
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:928
 msgid "Configure the splash screen shown while starting applications"
 msgstr ""
 "Configurer l'écran de démarrage affiché lors du lancement des applications."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1086
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:935
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:934
 msgid "Configure the visual appearance of applications"
 msgstr "Configurer l'apparence visuelle des applications"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1094
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:941
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:940
 msgid "Configure drawing tablets and stylus settings"
 msgstr "Configurer les paramètres des tablettes graphiques et des stylets"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1102
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:946
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:945
 msgid "Configure laptop touchpad behavior and gestures"
 msgstr ""
 "Configurer le comportement et les gestes du pavé tactile de l'ordinateur "
@@ -740,50 +742,50 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1110
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:952
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:951
 msgid "Configure touchscreen behavior and calibration"
 msgstr "Configurer le comportement et l'étalonnage de l'écran tactile"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1119
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:958
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:957
 msgid "Configure trash bin behavior and cleanup settings"
 msgstr ""
 "Configurer le comportement de la corbeille et les paramètres de nettoyage"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1129
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:969
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:968
 msgid "Change desktop background image and slideshow settings"
 msgstr "Modifier l'image de fond du bureau et les paramètres de diaporama"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1251
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:976
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:975
 msgid "Configure the system's landing page and default widgets."
 msgstr "Configurer la page d'accueil du système et les widgets par défaut."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 930
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:982
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:981
 msgid "Manage FireWire Audio Interfaces - FfadoMixer"
 msgstr "Gérer les interfaces audio FireWire - FfadoMixer"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 932
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:984
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:983
 msgid "Control Panel for your FireWire Audio Interfaces."
 msgstr "Panneau de configuration pour vos interfaces audio FireWire."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1148
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:990
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:989
 msgid "Access your files and folders."
 msgstr "Accéder à vos fichiers et dossiers."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1157
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:996
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:995
 msgid ""
 "This program can transfer files between smartphones, tablets, and other "
 "computers. With it, you can, for example, use your smartphone as a wireless "
@@ -802,79 +804,79 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 497
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1002
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1001
 msgid "Access the command terminal."
 msgstr "Accéder au terminal de commandes."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 957
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1007
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1006
 msgid "Password Manager - KWalletManager"
 msgstr "Gestionnaire de mots de passe - KWalletManager"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1174
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1009
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1008
 msgid "Tool for managing KDE wallets"
 msgstr "Outil de gestion des portefeuilles KDE"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1182
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1016
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1015
 msgid "Add or remove programs installed on the system"
 msgstr "Ajouter ou supprimer des programmes installés sur le système"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1188
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1021
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1020
 msgid "Connect to internet using Android"
 msgstr "Se connecter à Internet via Android"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1196
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1028
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1027
 msgid "Connect to internet using iOS"
 msgstr "Se connecter à Internet via iOS"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 182
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1039
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1038
 msgid "Connect to Internet"
 msgstr "Se connecter à Internet"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 485
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1056
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1067
 msgid "Snapshots and backups"
 msgstr "Instantanés et sauvegardes"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 486
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1057
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1068
 msgid "Create or activate restore points"
 msgstr "Créer ou activer des points de restauration"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 997
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1063
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1074
 msgid "Biglinux Settings"
 msgstr "Paramètres de BigLinux"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 998
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1064
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1075
 msgid "Simplify switching BigLinux operation."
 msgstr "Simplifier le changement de mode de fonctionnement de BigLinux."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1228
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1074
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1085
 msgid "BigLinux Themes"
 msgstr "Thèmes BigLinux"
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/bigbashview/apps/bigcontrolcenter/getappinfo.py,
 # line: 52
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1077
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1088
 msgid ""
 "We provide complete configurations for you to select in an extremely simple "
 "way."
@@ -884,7 +886,7 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1261
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1089
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1100
 msgid "Configure feedback and usage report preferences."
 msgstr ""
 "Configurer les préférences de retour d'information et de rapport "
@@ -892,13 +894,32 @@ msgstr ""
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1271
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1096
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1107
 msgid "Configure automatic actions for when devices are connected."
 msgstr ""
 "Configurer les actions automatiques lors de la connexion de périphériques."
 
 # bigcontrolcenter/bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py,
 # line: 1309
-#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1104
+#: bigcontrolcenter/usr/share/biglinux/bigcontrolcenter/utils/app_finder.py:1115
 msgid "Configure search and indexing options in Plasma."
 msgstr "Configurer les options de recherche et d'indexation dans Plasma."
+
+#: bigcontrolcenter/usr/bin/guvcview-verify-busy:20
+#, sh-format
+msgid ""
+"A webcam já está sendo utilizada pelo programa: $WEBCAM_BUSY\n"
+"\n"
+"Abrirei em modo de configuração.\n"
+"As alterações feitas podem ser vistas\n"
+"na imagem da sua webcam em outros programas."
+msgstr ""
+"La webcam est déjà utilisée par le programme : $WEBCAM_BUSY\n"
+"\n"
+"Elle s’ouvrira en mode de configuration.\n"
+"Les modifications seront visibles\n"
+"dans l’image de la webcam affichée par les autres programmes."
+
+#: bigcontrolcenter/usr/bin/guvcview-verify-busy:24
+msgid "Webcam"
+msgstr "Webcam"
