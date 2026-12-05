@@ -30,7 +30,7 @@ MENU_FILES=("biglinux-config.desktop" "big-reset.desktop" "org.biglinux.welcome.
 "org.kde.ksystemlog.desktop" "org.kde.filelight.desktop" "klassy-settings.desktop" 
 "firewall-config.desktop" "qefientrymanager.desktop" "br.com.biglinux-settings.desktop" "org.ffado.FfadoMixer.desktop"
 "stoken-gui-small.desktop" "stoken-gui.desktop" "org.fcitx.Fcitx5.desktop" "br.com.biglinux.bighardwareinfo.desktop"
-"br.com.biglinux.drivermanager.desktop")
+"br.com.biglinux.drivermanager.desktop" "br.com.biglinux.BtrfsSnapshot.desktop" "br.com.biglinux.FreeSpace.desktop")
 
 # Function to clean menu (hide desktop files)
 clean_menu() {
