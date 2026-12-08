@@ -114,10 +114,31 @@ class AppFinder:
 
                 program_dict[entry_id] = program_info
 
+        # On btrfs, restore points take the starred place from Timeshift where
+        # both are installed; Timeshift stays under System. Elsewhere only
+        # Timeshift works.
+        if (
+            "br.com.biglinux.BtrfsSnapshot" in program_dict
+            and "timeshift-gtk" in program_dict
+            and self._root_is_btrfs()
+        ):
+            program_dict["timeshift-gtk"]["app_categories"] = "System"
+
         # Convert dictionary to list, maintaining only unique entries
         programs = list(program_dict.values())
 
         return programs
+
+    def _root_is_btrfs(self):
+        """Whether the running system's root is btrfs, as the last mount of /
+        says."""
+        fstype = ""
+        with open("/proc/self/mounts", encoding="utf-8") as mounts:
+            for line in mounts:
+                fields = line.split()
+                if len(fields) > 2 and fields[1] == "/":
+                    fstype = fields[2]
+        return fstype == "btrfs"
 
     def _find_desktop_files(self):
         """
