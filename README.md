@@ -29,7 +29,7 @@
 
 ### Requirements
 - Python 3.10+
-- GTK 4.16+
+- GTK 4.18+
 - libadwaita 1.6+
 - PyGObject
 - BigLinux (recommended, but can run on other Linux distros with dependencies)
