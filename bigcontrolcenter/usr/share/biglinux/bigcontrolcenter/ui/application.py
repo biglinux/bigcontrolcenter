@@ -210,11 +210,11 @@ class BigControlCenterApp(Adw.Application):
         content_toolbar_view.set_content(self.content_stack)
 
         # Create content page
-        self.content_page = Adw.NavigationPage.new(content_toolbar_view, "Programs")
+        self.content_page = Adw.NavigationPage.new(content_toolbar_view, _("Programs"))
         self.content_view.push(self.content_page)
 
         # Set up the split view with navigation views
-        sidebar_nav_page = Adw.NavigationPage.new(self.sidebar_view, "Categories")
+        sidebar_nav_page = Adw.NavigationPage.new(self.sidebar_view, _("Categories"))
         content_nav_page = Adw.NavigationPage.new(self.content_view, "Content")
         self.split_view.set_sidebar(sidebar_nav_page)
         self.split_view.set_content(content_nav_page)
