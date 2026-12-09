@@ -229,12 +229,33 @@ class BigControlCenterApp(Adw.Application):
         self.category_sidebar.select_initial_category()
 
         # Show the window
+        self._active_handler = self.window.connect("notify::is-active", self._repeat_active_state)
         self.window.present()
 
         # Add key event controller to redirect key presses to search
         key_controller = Gtk.EventControllerKey.new()
         key_controller.connect("key-pressed", self._on_key_pressed)
         self.window.add_controller(key_controller)
+
+    def _repeat_active_state(self, window, _param):
+        """Tell screen readers once more that the new window is active.
+
+        GTK drops AT-SPI events until it learns which events screen readers
+        listen to, so the activation of a window shown at startup can reach
+        none of them and Orca says nothing. Repeat it, and the focus, once
+        that reply has had time to arrive.
+        """
+        if window.is_active():
+            window.disconnect(self._active_handler)
+            GLib.timeout_add(500, self._send_active_state, window)
+
+    def _send_active_state(self, window):
+        if window.is_active():
+            window.update_platform_state(Gtk.AccessiblePlatformState.ACTIVE)
+            focus = window.get_focus()
+            if focus is not None:
+                focus.update_platform_state(Gtk.AccessiblePlatformState.FOCUSED)
+        return GLib.SOURCE_REMOVE
 
     def _on_key_pressed(self, controller, keyval, keycode, state):
         """Handle key presses and redirect to search entry"""
