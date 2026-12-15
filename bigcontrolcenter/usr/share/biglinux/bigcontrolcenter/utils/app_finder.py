@@ -349,6 +349,8 @@ class AppFinder:
             "kcm_pulseaudio.desktop",
             "stoken-gui-small.desktop",
             "org.fcitx.Fcitx5.desktop",
+            # Listed through biglinux-config.desktop.
+            "com.biglinux.config.desktop",
         ]
 
         # Add session-based exclusions (exclude _x11 in Wayland, exclude non-_x11 in X11)
